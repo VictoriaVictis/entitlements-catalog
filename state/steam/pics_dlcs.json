@@ -346675,6 +346675,10 @@
     "parent": 4936120,
     "name": "Necromancer Idle - Druid"
   },
+  "5557450": {
+    "parent": 1565490,
+    "name": "Train Station Tycoon - Special Trains"
+  },
   "5557570": {
     "parent": 5545970,
     "name": "Guildlands - Market Pass"
@@ -346721,7 +346725,7 @@
   },
   "5559590": {
     "parent": 3232660,
-    "name": "Im Bann der Dunklen Jagd – Anomaly Protocol"
+    "name": "Im Bann Der Dunklen Jagd – Anomaly Protocol"
   },
   "5559780": {
     "parent": 3220060,
@@ -347655,6 +347659,10 @@
     "parent": 2808930,
     "name": "Lust Goddess — Mascot Arxia"
   },
+  "5617350": {
+    "parent": 5382160,
+    "name": "Cutteridge Estate - Bramblenook Farm Pack"
+  },
   "5617650": {
     "parent": 5485540,
     "name": "The Gloaming Hand - Patron of the Gloaming"
@@ -347931,6 +347939,10 @@
     "parent": 2230980,
     "name": "Caribbean Legend - Fresh Coat"
   },
+  "5649510": {
+    "parent": 4414620,
+    "name": "Book Nook - Digital Artbook"
+  },
   "5649720": {
     "parent": 3953240,
     "name": "Gay Sex Simulator - Poop Cleaner Simulator Pack"
@@ -347955,9 +347967,17 @@
     "parent": 5123580,
     "name": "Alienshire - Supporter Pack"
   },
+  "5652850": {
+    "parent": 4463520,
+    "name": "Moomin: Midsummer Madness - Wallpaper Pack"
+  },
   "5653820": {
     "parent": 4749880,
     "name": "Desktop Bouncer - Squishy Sudoku"
+  },
+  "5654570": {
+    "parent": 3218710,
+    "name": "Everlusting Life - Autumn Mascot Ula"
   },
   "5655060": {
     "parent": 5405820,
@@ -347979,6 +347999,10 @@
     "parent": 1892370,
     "name": "Riding to Bounce City - Christmas set B"
   },
+  "5664830": {
+    "parent": 4360440,
+    "name": "Blockus Party - After Dark"
+  },
   "5665680": {
     "parent": 5070650,
     "name": "First Class Waifu — Midnight Layover"
@@ -347998,5 +348022,9 @@
   "5666440": {
     "parent": 3953490,
     "name": "无限幻想战线 - 离线 Unity 源码包"
+  },
+  "5677210": {
+    "parent": 5315560,
+    "name": "Sort Them Socks - New Year"
   }
 }
