@@ -6186,6 +6186,11 @@
       "1270240": "Hot And Lovely 2 - patch"
     }
   },
+  "1257610": {
+    "dlcs": {
+      "2448010": "Prison Architect 2 - Warden's Edition Upgrade"
+    }
+  },
   "1260110": {
     "dlcs": {
       "1267140": "Autumn",
@@ -7639,12 +7644,6 @@
       "3774970": "TSG DH ModLoader - 原版大厅列表"
     }
   },
-  "4084710": {
-    "dlcs": {
-      "4601210": "Rayman Legends Retold - Standard Edition - Prepurchase - Ubisoft Activation",
-      "4601220": "Rayman Legends Retold - Deluxe Edition - Prepurchase - Ubisoft Activation"
-    }
-  },
   "4145360": {
     "dlcs": {
       "4591510": "LittleRunner Zipline",
@@ -7653,6 +7652,11 @@
       "4642960": "LittleRunner Laser‌",
       "4642970": "LittleRunner ForceField",
       "4642980": "LittleRunner Chain"
+    }
+  },
+  "4315530": {
+    "dlcs": {
+      "5761660": "Rayman Origins Enhanced - Standard edition - Ubisoft Activation"
     }
   },
   "4669360": {
