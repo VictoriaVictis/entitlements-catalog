@@ -347167,6 +347167,10 @@
     "parent": 3986140,
     "name": "Aerospace Engineering Sandbox: Progress Pack"
   },
+  "5586680": {
+    "parent": 5043180,
+    "name": "CoasterWorks - Splashdown"
+  },
   "5587010": {
     "parent": 5586930,
     "name": "DeadPoly Desert Axe"
@@ -347206,6 +347210,10 @@
   "5590850": {
     "parent": 341040,
     "name": "Wars Across the World: Tripoli 1801"
+  },
+  "5591160": {
+    "parent": 2688950,
+    "name": "Planet Coaster 2: Mechanical Marvels"
   },
   "5591170": {
     "parent": 5341410,
@@ -347359,6 +347367,10 @@
     "parent": 4903900,
     "name": "Find Cats 9: Storybook Adventure"
   },
+  "5597450": {
+    "parent": 1618380,
+    "name": "Spellmasons - Arena"
+  },
   "5597750": {
     "parent": 4878710,
     "name": "知夏官方cos壁纸"
@@ -347483,6 +347495,10 @@
     "parent": 5601240,
     "name": "OVERSPRAY - Founder's Pack"
   },
+  "5603320": {
+    "parent": 2753900,
+    "name": "The King is Watching: Crowns of Legends"
+  },
   "5603570": {
     "parent": 1097580,
     "name": "CUSTOM ORDER MAID 3D2&2.5 Situation Character Pack Hotel Escort Empire Charming"
@@ -347519,6 +347535,10 @@
     "parent": 4358330,
     "name": "Home Alone The Invasion PART I Prologue"
   },
+  "5605670": {
+    "parent": 4358330,
+    "name": "Dead End Streets: Home Alone The Invasion PART I"
+  },
   "5605960": {
     "parent": 4160210,
     "name": "The Artisan of Glimmith - Lunar Lights"
@@ -347554,6 +347574,10 @@
   "5606950": {
     "parent": 1407990,
     "name": "First Touch - Founder Pack"
+  },
+  "5607150": {
+    "parent": 4868390,
+    "name": "Mini Monuments - Digital Keepsakes"
   },
   "5607320": {
     "parent": 553520,
@@ -347643,6 +347667,10 @@
     "parent": 1203620,
     "name": "Enshrouded - Winter Hearth Pack"
   },
+  "5611550": {
+    "parent": 757550,
+    "name": "Football Story Supporter Pack"
+  },
   "5611680": {
     "parent": 5485540,
     "name": "The Gloaming Hand - Midnight"
@@ -347658,6 +347686,10 @@
   "5613340": {
     "parent": 5583300,
     "name": "Femboy Futa Cruise Wallpaper Pack"
+  },
+  "5613710": {
+    "parent": 4382520,
+    "name": "Peaceful Fishing Story - Snowy Village Pack"
   },
   "5613800": {
     "parent": 3019020,
@@ -347715,9 +347747,37 @@
     "parent": 3301840,
     "name": "凡修—交易扩展"
   },
+  "5614510": {
+    "parent": 5536170,
+    "name": "STRAY BULLET - Pack Fundador"
+  },
+  "5614900": {
+    "parent": 5407750,
+    "name": "Pointaway Full Version Unlock"
+  },
   "5614920": {
     "parent": 5105490,
     "name": "Sorcerous 2 Digital Art Book"
+  },
+  "5615160": {
+    "parent": 4946790,
+    "name": "炼金之城-超凡藏品"
+  },
+  "5615170": {
+    "parent": 4946790,
+    "name": "炼金之城-史诗专家"
+  },
+  "5615180": {
+    "parent": 4946790,
+    "name": "炼金之城-材料补给"
+  },
+  "5615190": {
+    "parent": 4946790,
+    "name": "炼金之城-仓库拓展包"
+  },
+  "5615200": {
+    "parent": 4946790,
+    "name": "炼金之城-史诗配件"
   },
   "5616640": {
     "parent": 5005100,
@@ -347763,9 +347823,33 @@
     "parent": 5430920,
     "name": "Kingdom.py - Supporter Pack"
   },
+  "5618930": {
+    "parent": 31840,
+    "name": "Nancy Drew®: Danger on Deception Island Strategy Guide"
+  },
   "5619050": {
     "parent": 3314580,
-    "name": "Trash Day - Cleetus the Christmas Opossum Pack"
+    "name": "Trash Day - Claus the Christmas Opossum Pack"
+  },
+  "5619100": {
+    "parent": 31850,
+    "name": "Nancy Drew®: Ghost Dogs of Moon Lake Strategy Guide"
+  },
+  "5619150": {
+    "parent": 43600,
+    "name": "Nancy Drew®: Warnings at Waverly Academy Strategy Guide"
+  },
+  "5619200": {
+    "parent": 1038450,
+    "name": "Nancy Drew®: Midnight in Salem Strategy Guide"
+  },
+  "5619450": {
+    "parent": 31900,
+    "name": "Nancy Drew®: The Creature of Kapu Cave Strategy Guide"
+  },
+  "5619480": {
+    "parent": 31890,
+    "name": "Nancy Drew®: Secret of the Scarlet Hand Strategy Guide"
   },
   "5620270": {
     "parent": 5227410,
@@ -347794,6 +347878,10 @@
   "5620600": {
     "parent": 2599950,
     "name": "Backwoods Town - Supporter Pack"
+  },
+  "5620900": {
+    "parent": 1414640,
+    "name": "Early Quest - La Forgia"
   },
   "5623250": {
     "parent": 5608870,
@@ -347830,6 +347918,10 @@
   "5626020": {
     "parent": 3768660,
     "name": "About a Boy - Digital Artbook"
+  },
+  "5626650": {
+    "parent": 2743460,
+    "name": "Granvir - Vital Shell Parts Pack"
   },
   "5627280": {
     "parent": 1358830,
@@ -348095,6 +348187,14 @@
     "parent": 2234650,
     "name": "Zotenhold - The Drowned Coast"
   },
+  "5644510": {
+    "parent": 5617310,
+    "name": "Femboy Futa Vampire Supporter Pack"
+  },
+  "5644520": {
+    "parent": 5617310,
+    "name": "Femboy Futa Vampire Wallpaper Pack"
+  },
   "5647660": {
     "parent": 2274120,
     "name": "NSFW Solitaire - Lesbian Love Video"
@@ -348151,6 +348251,10 @@
     "parent": 2528800,
     "name": "Talents - Background Images Pack"
   },
+  "5651420": {
+    "parent": 5200620,
+    "name": "Dungeonbound: Supporter Pack"
+  },
   "5651480": {
     "parent": 5640860,
     "name": "Epeiros: Your Story"
@@ -348171,6 +348275,10 @@
     "parent": 3218710,
     "name": "Everlusting Life - Autumn Mascot Ula"
   },
+  "5654770": {
+    "parent": 5036480,
+    "name": "Fox Exorcist Side Stories: Four Seasons in a Tiny Room"
+  },
   "5655060": {
     "parent": 5405820,
     "name": "Moonbow - Supporter Pack"
@@ -348182,6 +348290,10 @@
   "5657010": {
     "parent": 5382240,
     "name": "I SUCK DICKS AND HATE AI: HAPPY NEW SLOP"
+  },
+  "5658480": {
+    "parent": 3081280,
+    "name": "Wretch: Divine Ascent-周年豪华皮肤包"
   },
   "5658850": {
     "parent": 4135050,
@@ -348231,9 +348343,29 @@
     "parent": 4710120,
     "name": "Bunny Waifu — Lucky After Dark"
   },
+  "5665770": {
+    "parent": 1292630,
+    "name": "3on3 FreeStyle - 10th Anniversary Memory Pack"
+  },
   "5666440": {
     "parent": 3953490,
     "name": "无限幻想战线 - 离线 Unity 源码包"
+  },
+  "5666470": {
+    "parent": 5458210,
+    "name": "How They Built the Pyramids - Supporter Pack"
+  },
+  "5666790": {
+    "parent": 5660140,
+    "name": "RIM - Supporter Pack: Coffee"
+  },
+  "5666800": {
+    "parent": 5660140,
+    "name": "RIM - Supporter Pack: Chicken"
+  },
+  "5666810": {
+    "parent": 5660140,
+    "name": "RIM - Supporter Pack: Camera"
   },
   "5667160": {
     "parent": 666820,
@@ -348242,6 +348374,18 @@
   "5667760": {
     "parent": 3173780,
     "name": "Toadled: Eating Frenzy Artbook"
+  },
+  "5670540": {
+    "parent": 31920,
+    "name": "Nancy Drew®: The Phantom of Venice Strategy Guide"
+  },
+  "5670700": {
+    "parent": 42230,
+    "name": "Nancy Drew®: Trail of the Twister Strategy Guide"
+  },
+  "5670880": {
+    "parent": 202670,
+    "name": "Nancy Drew®: Alibi in Ashes Strategy Guide"
   },
   "5671670": {
     "parent": 5188560,
@@ -348255,6 +348399,22 @@
     "parent": 4233260,
     "name": "Cybersoul: Mythic Mainframe"
   },
+  "5675700": {
+    "parent": 5043180,
+    "name": "CoasterWorks - Desert & Frontier Scenery"
+  },
+  "5675710": {
+    "parent": 5043180,
+    "name": "CoasterWorks - Medieval & Historic Scenery"
+  },
+  "5675720": {
+    "parent": 5043180,
+    "name": "CoasterWorks - Industrial & City Scenery"
+  },
+  "5675730": {
+    "parent": 5043180,
+    "name": "CoasterWorks - Rocks & Wilderness"
+  },
   "5677210": {
     "parent": 5315560,
     "name": "Sort Them Socks - New Year"
@@ -348267,6 +348427,22 @@
     "parent": 1827980,
     "name": "Idle Spiral - Shadow Play Fusion"
   },
+  "5686450": {
+    "parent": 5125140,
+    "name": "Gods of Eternity: Sex & Death - Supporter Pack"
+  },
+  "5689960": {
+    "parent": 42220,
+    "name": "Nancy Drew®: The Captive Curse Strategy Guide"
+  },
+  "5689980": {
+    "parent": 31910,
+    "name": "Nancy Drew®: The Haunting of Castle Malloy Strategy Guide"
+  },
+  "5690110": {
+    "parent": 42210,
+    "name": "Nancy Drew®: Secrets Can Kill REMASTERED Strategy Guide"
+  },
   "5691870": {
     "parent": 5434100,
     "name": "Earthframe Studio - Earth 8K Texture Pack"
@@ -348274,6 +348450,10 @@
   "5691880": {
     "parent": 5434100,
     "name": "Earthframe Studio - Earth 16K Texture Pack"
+  },
+  "5691940": {
+    "parent": 4522520,
+    "name": "若诅咒以爱之名 - 支持者包"
   },
   "5692250": {
     "parent": 5323250,
@@ -348283,6 +348463,22 @@
     "parent": 5323250,
     "name": "Starfall Defense - Supernova Crown Pack"
   },
+  "5694580": {
+    "parent": 4188150,
+    "name": "Atomic Brain Bronze Edition"
+  },
+  "5694590": {
+    "parent": 4188150,
+    "name": "Atomic Brain Silver Edition"
+  },
+  "5694610": {
+    "parent": 4188150,
+    "name": "Atomic Brain Gold Edition"
+  },
+  "5694620": {
+    "parent": 4188150,
+    "name": "Atomic Brain: The Developer’s Path, Edition"
+  },
   "5697260": {
     "parent": 5372790,
     "name": "迷你电网：专家模式DLC"
@@ -348290,6 +348486,26 @@
   "5697430": {
     "parent": 5425700,
     "name": "Bouture - Christmas 2026"
+  },
+  "5701040": {
+    "parent": 572710,
+    "name": "Nancy Drew®: Labyrinth of Lies Strategy Guide"
+  },
+  "5701610": {
+    "parent": 220420,
+    "name": "Nancy Drew®: The Deadly Device Strategy Guide"
+  },
+  "5701790": {
+    "parent": 572720,
+    "name": "Nancy Drew®: The Shattered Medallion Strategy Guide"
+  },
+  "5701820": {
+    "parent": 572700,
+    "name": "Nancy Drew®: Sea of Darkness Strategy Guide"
+  },
+  "5701860": {
+    "parent": 210230,
+    "name": "Nancy Drew®: Tomb of the Lost Queen Strategy Guide"
   },
   "5704810": {
     "parent": 4563570,
