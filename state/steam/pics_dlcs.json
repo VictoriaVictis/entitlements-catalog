@@ -347347,6 +347347,10 @@
     "parent": 5497040,
     "name": "挂机伏魔录 - 天外剑尊·职业扩展包"
   },
+  "5596790": {
+    "parent": 5497040,
+    "name": "挂机伏魔录 - 九幽魔域·终局远征扩展"
+  },
   "5596810": {
     "parent": 1125030,
     "name": "Hentai Ninja Garden - Chapter 2"
@@ -347451,6 +347455,18 @@
     "parent": 5402860,
     "name": "勇者喵傳說 - 第二章：晴信與最後一顆丸子"
   },
+  "5601420": {
+    "parent": 4718380,
+    "name": "AQUAFALL - Knight Skin"
+  },
+  "5601430": {
+    "parent": 4718380,
+    "name": "AQUAFALL - Skeleton Skin"
+  },
+  "5601440": {
+    "parent": 4718380,
+    "name": "AQUAFALL - Sumo Skin"
+  },
   "5601580": {
     "parent": 4932180,
     "name": "Railway Dispatcher Pro - Niigata Chiho Railway"
@@ -347470,6 +347486,10 @@
   "5602030": {
     "parent": 1333350,
     "name": "Angel Legion-DLC Sea Breeze Heartbeat F"
+  },
+  "5602040": {
+    "parent": 1333350,
+    "name": "Angel Legion-DLC Chroma Silhouette (Deep Blue)"
   },
   "5602050": {
     "parent": 1333350,
@@ -347635,9 +347655,33 @@
     "parent": 5352660,
     "name": "Arrange & Restore – Oddball Companions"
   },
+  "5608830": {
+    "parent": 5352660,
+    "name": "Arrange & Restore – Sea Companions"
+  },
+  "5608840": {
+    "parent": 5352660,
+    "name": "Arrange & Restore – Wild Companions"
+  },
+  "5608900": {
+    "parent": 5352660,
+    "name": "Arrange & Restore – Sleepy Companions"
+  },
   "5609040": {
     "parent": 4593480,
     "name": "Eden Camp - Supporter Pack"
+  },
+  "5609080": {
+    "parent": 5352660,
+    "name": "Arrange & Restore – Reef Companions"
+  },
+  "5609090": {
+    "parent": 5352660,
+    "name": "Arrange & Restore – Sky Companions"
+  },
+  "5609100": {
+    "parent": 5352660,
+    "name": "Arrange & Restore – House Companions"
   },
   "5609910": {
     "parent": 5513350,
@@ -348027,6 +348071,10 @@
     "parent": 5193770,
     "name": "Koishi’s Fishing Journal - Premium Decorations Supporter Pack"
   },
+  "5634460": {
+    "parent": 5528050,
+    "name": "Iris Studio - Iris Cut"
+  },
   "5635180": {
     "parent": 4906500,
     "name": "S.A.M. - Stasis Asset Management Case File"
@@ -348046,6 +348094,10 @@
   "5635440": {
     "parent": 5467680,
     "name": "Charmosaic - Serene Japan"
+  },
+  "5635450": {
+    "parent": 5467680,
+    "name": "Charmosaic - Fresh Harvest"
   },
   "5635620": {
     "parent": 5104500,
@@ -348179,6 +348231,10 @@
     "parent": 2889200,
     "name": "ZJ the Ball Challenge (Level 5C)"
   },
+  "5643340": {
+    "parent": 5528050,
+    "name": "Iris Studio - Iris Track"
+  },
   "5643590": {
     "parent": 3301840,
     "name": "凡修—功法自动修炼"
@@ -348194,6 +348250,18 @@
   "5644520": {
     "parent": 5617310,
     "name": "Femboy Futa Vampire Wallpaper Pack"
+  },
+  "5645680": {
+    "parent": 5481140,
+    "name": "Geometry Platforms: Vanguard Pack"
+  },
+  "5645690": {
+    "parent": 5481140,
+    "name": "Geometry Platforms: Apex Pack"
+  },
+  "5647470": {
+    "parent": 4461460,
+    "name": "Fantasy Blacksmith Simulator - Hellsmiths Outfits Pack"
   },
   "5647660": {
     "parent": 2274120,
@@ -348267,6 +348335,10 @@
     "parent": 4463520,
     "name": "Moomin: Midsummer Madness - Wallpaper Pack"
   },
+  "5653070": {
+    "parent": 5528050,
+    "name": "Iris Studio - Iris Agent"
+  },
   "5653820": {
     "parent": 4749880,
     "name": "Desktop Bouncer - Squishy Sudoku"
@@ -348291,6 +348363,10 @@
     "parent": 5382240,
     "name": "I SUCK DICKS AND HATE AI: HAPPY NEW SLOP"
   },
+  "5657160": {
+    "parent": 5454740,
+    "name": "BubbleStory"
+  },
   "5658480": {
     "parent": 3081280,
     "name": "Wretch: Divine Ascent-周年豪华皮肤包"
@@ -348299,9 +348375,21 @@
     "parent": 4135050,
     "name": "Kameko Artbook"
   },
+  "5660190": {
+    "parent": 3366710,
+    "name": "Color-A-Cube - Winter Pack 2026"
+  },
   "5660340": {
     "parent": 1507390,
     "name": "Hentai C-GUM VACCINATION - Artbook NSFW"
+  },
+  "5660750": {
+    "parent": 5597250,
+    "name": "The Witch Is Out - The Winter Attic"
+  },
+  "5661670": {
+    "parent": 3161250,
+    "name": "Bleeding Nightmare - Supporter Pack"
   },
   "5663390": {
     "parent": 5567360,
@@ -348371,9 +348459,17 @@
     "parent": 666820,
     "name": "Skirmish Line - Supporter"
   },
+  "5667350": {
+    "parent": 2738170,
+    "name": "Edge of Memories - Digital Artbook"
+  },
   "5667760": {
     "parent": 3173780,
     "name": "Toadled: Eating Frenzy Artbook"
+  },
+  "5667930": {
+    "parent": 5478680,
+    "name": "Pixel Pause - Cozy Winter Pack"
   },
   "5670540": {
     "parent": 31920,
@@ -348415,9 +348511,37 @@
     "parent": 5043180,
     "name": "CoasterWorks - Rocks & Wilderness"
   },
+  "5676260": {
+    "parent": 1470810,
+    "name": "Plushy Store Tidy Up - Chocolate Festival Store"
+  },
+  "5677140": {
+    "parent": 5109640,
+    "name": "Gas Station Horror - Chapter Two: The way home"
+  },
   "5677210": {
     "parent": 5315560,
     "name": "Sort Them Socks - New Year"
+  },
+  "5677240": {
+    "parent": 5676670,
+    "name": "Questwing - Archer"
+  },
+  "5677250": {
+    "parent": 5676670,
+    "name": "Questwing - Priest"
+  },
+  "5677260": {
+    "parent": 5676670,
+    "name": "Questwing - Druid"
+  },
+  "5677270": {
+    "parent": 5676670,
+    "name": "Questwing - Warlock"
+  },
+  "5677720": {
+    "parent": 4968700,
+    "name": "Hoop Dynasty: Rise of a Legend – Before the Blades"
   },
   "5679700": {
     "parent": 5248290,
@@ -348479,6 +348603,10 @@
     "parent": 4188150,
     "name": "Atomic Brain: The Developer’s Path, Edition"
   },
+  "5695970": {
+    "parent": 4517570,
+    "name": "STARCULT Night Twisted Age - Digital Artbook"
+  },
   "5697260": {
     "parent": 5372790,
     "name": "迷你电网：专家模式DLC"
@@ -348507,6 +348635,10 @@
     "parent": 210230,
     "name": "Nancy Drew®: Tomb of the Lost Queen Strategy Guide"
   },
+  "5704390": {
+    "parent": 1922010,
+    "name": "Breachers - Yuletide Bundle"
+  },
   "5704810": {
     "parent": 4563570,
     "name": "Battle 3D - Strategy game - Desert Map"
@@ -348527,6 +348659,10 @@
     "parent": 1142870,
     "name": "Hentai Fight Club - Masked Fighters"
   },
+  "5734990": {
+    "parent": 5153730,
+    "name": "Apprentice Mage Gale - Winter Supporter Pack"
+  },
   "5760370": {
     "parent": 4084710,
     "name": "Rayman Origins Enhanced - Ubisoft Connect Activation"
@@ -348534,5 +348670,21 @@
   "5761660": {
     "parent": 4315530,
     "name": "Rayman Origins Enhanced - Standard edition - Ubisoft Activation"
+  },
+  "5761750": {
+    "parent": 5584830,
+    "name": "Case Unknown: The Complete Files - The True Crime Files"
+  },
+  "5766450": {
+    "parent": 5361370,
+    "name": "The Theory of Humanity: Zombie DLC"
+  },
+  "5766980": {
+    "parent": 5493880,
+    "name": "Home Sweet Bunker: Bunker Tycoon - Supporter Pack"
+  },
+  "5777650": {
+    "parent": 4084710,
+    "name": "Rayman Legends Retold - Deluxe Upgrade Pack - Ubisoft Activation"
   }
 }
