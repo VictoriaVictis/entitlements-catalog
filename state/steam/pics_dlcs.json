@@ -347475,6 +347475,10 @@
     "parent": 1333350,
     "name": "Angel Legion-DLC Street Spotlight F"
   },
+  "5601710": {
+    "parent": 4596020,
+    "name": "SupporterBundle"
+  },
   "5601910": {
     "parent": 3925820,
     "name": "Proximity Core - Overlay & Extras"
@@ -347562,6 +347566,10 @@
   "5605960": {
     "parent": 4160210,
     "name": "The Artisan of Glimmith - Lunar Lights"
+  },
+  "5605990": {
+    "parent": 5013480,
+    "name": "NextBot PANIC! - Supporter Pack"
   },
   "5606040": {
     "parent": 4275250,
@@ -347895,6 +347903,10 @@
     "parent": 31890,
     "name": "Nancy Drew®: Secret of the Scarlet Hand Strategy Guide"
   },
+  "5619700": {
+    "parent": 3873610,
+    "name": "vrOS for Meta Quest"
+  },
   "5620270": {
     "parent": 5227410,
     "name": "RealSub Local Translation Model – Also Available in EU, UK & Korea"
@@ -347990,6 +348002,10 @@
   "5629100": {
     "parent": 1125030,
     "name": "Hentai Ninja Garden - Night of a Hundred Lanterns"
+  },
+  "5629420": {
+    "parent": 5586070,
+    "name": "Delete Please"
   },
   "5629550": {
     "parent": 5465230,
@@ -348138,6 +348154,10 @@
   "5635730": {
     "parent": 5104500,
     "name": "Own The Map - Japan Houses"
+  },
+  "5636220": {
+    "parent": 4654450,
+    "name": "SOS! Love~Controlled Love Link"
   },
   "5636620": {
     "parent": 3320410,
@@ -348331,6 +348351,10 @@
     "parent": 5123580,
     "name": "Alienshire - Supporter Pack"
   },
+  "5652170": {
+    "parent": 3355240,
+    "name": "Teach Kids Games: Advanced"
+  },
   "5652850": {
     "parent": 4463520,
     "name": "Moomin: Midsummer Madness - Wallpaper Pack"
@@ -348342,6 +348366,10 @@
   "5653820": {
     "parent": 4749880,
     "name": "Desktop Bouncer - Squishy Sudoku"
+  },
+  "5653940": {
+    "parent": 5453220,
+    "name": "Terrible Children - Deluxe Edition"
   },
   "5654570": {
     "parent": 3218710,
@@ -348383,6 +348411,10 @@
     "parent": 1507390,
     "name": "Hentai C-GUM VACCINATION - Artbook NSFW"
   },
+  "5660710": {
+    "parent": 4018610,
+    "name": "A Tale About Digging A Hole Together - The Novel Based On The Game"
+  },
   "5660750": {
     "parent": 5597250,
     "name": "The Witch Is Out - The Winter Attic"
@@ -348390,6 +348422,10 @@
   "5661670": {
     "parent": 3161250,
     "name": "Bleeding Nightmare - Supporter Pack"
+  },
+  "5662880": {
+    "parent": 5524760,
+    "name": "Task Bar Deads - Auto Stash"
   },
   "5663390": {
     "parent": 5567360,
@@ -348471,6 +348507,14 @@
     "parent": 5478680,
     "name": "Pixel Pause - Cozy Winter Pack"
   },
+  "5668820": {
+    "parent": 5657450,
+    "name": "Tree-mendous Xmas - Supporter Pack Snowman Avatar"
+  },
+  "5668870": {
+    "parent": 2451010,
+    "name": "PROJECT HUNT - ARCTIC"
+  },
   "5670540": {
     "parent": 31920,
     "name": "Nancy Drew®: The Phantom of Venice Strategy Guide"
@@ -348482,6 +348526,14 @@
   "5670880": {
     "parent": 202670,
     "name": "Nancy Drew®: Alibi in Ashes Strategy Guide"
+  },
+  "5671170": {
+    "parent": 2908500,
+    "name": "Buggos 2 - Return of the Buggos!"
+  },
+  "5671640": {
+    "parent": 5657450,
+    "name": "Tree-mendous Xmas - Supporter Pack Nutcracker Avatar"
   },
   "5671670": {
     "parent": 5188560,
@@ -348511,9 +348563,17 @@
     "parent": 5043180,
     "name": "CoasterWorks - Rocks & Wilderness"
   },
+  "5676250": {
+    "parent": 5655550,
+    "name": "Goblin Card RPG: Tower Trials – Supporter Pack"
+  },
   "5676260": {
     "parent": 1470810,
     "name": "Plushy Store Tidy Up - Chocolate Festival Store"
+  },
+  "5676530": {
+    "parent": 3673110,
+    "name": "Don't Splash! - FUNROOMS"
   },
   "5677140": {
     "parent": 5109640,
@@ -348522,6 +348582,10 @@
   "5677210": {
     "parent": 5315560,
     "name": "Sort Them Socks - New Year"
+  },
+  "5677230": {
+    "parent": 5676670,
+    "name": "Questwing - Warhammer"
   },
   "5677240": {
     "parent": 5676670,
@@ -348546,6 +348610,10 @@
   "5679700": {
     "parent": 5248290,
     "name": "Roomy - RC Racing"
+  },
+  "5682100": {
+    "parent": 3024870,
+    "name": "WallpaperLab - Advanced mode"
   },
   "5683520": {
     "parent": 1827980,
@@ -348603,6 +348671,10 @@
     "parent": 4188150,
     "name": "Atomic Brain: The Developer’s Path, Edition"
   },
+  "5694870": {
+    "parent": 2328760,
+    "name": "Pinball FX - Williams™ Pinball Volume 11"
+  },
   "5695970": {
     "parent": 4517570,
     "name": "STARCULT Night Twisted Age - Digital Artbook"
@@ -348614,6 +348686,10 @@
   "5697430": {
     "parent": 5425700,
     "name": "Bouture - Christmas 2026"
+  },
+  "5700480": {
+    "parent": 5178700,
+    "name": "Fifty Depths Beneath Knossos: The Minotaur's Maze"
   },
   "5701040": {
     "parent": 572710,
@@ -348669,7 +348745,7 @@
   },
   "5761660": {
     "parent": 4315530,
-    "name": "Rayman Origins Enhanced - Standard edition - Ubisoft Activation"
+    "name": "Rayman Origins Enhanced Edition - Ubisoft Activation"
   },
   "5761750": {
     "parent": 5584830,
@@ -348682,6 +348758,18 @@
   "5766980": {
     "parent": 5493880,
     "name": "Home Sweet Bunker: Bunker Tycoon - Supporter Pack"
+  },
+  "5767600": {
+    "parent": 4955970,
+    "name": "Epoch Vault: Archive No. 02 — Titanic"
+  },
+  "5771050": {
+    "parent": 4646160,
+    "name": "VR180 SyncPro - VR Video Library"
+  },
+  "5771180": {
+    "parent": 5452650,
+    "name": "Draemony - Ancestral Auras"
   },
   "5777650": {
     "parent": 4084710,
