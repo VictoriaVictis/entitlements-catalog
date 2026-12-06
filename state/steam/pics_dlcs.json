@@ -348215,6 +348215,10 @@
     "parent": 5622900,
     "name": "Protect Your Postcode: Rockmen From Mars - Oceania Maps"
   },
+  "5638710": {
+    "parent": 4388710,
+    "name": "Hypernova - Prismfall Cosmetic Pack"
+  },
   "5639170": {
     "parent": 65800,
     "name": "Dungeon Defenders - Storage Expansion DLC"
@@ -348230,6 +348234,10 @@
   "5639520": {
     "parent": 5231360,
     "name": "Thinki - Puzzle Pack 1"
+  },
+  "5640790": {
+    "parent": 5545970,
+    "name": "Guildlands - Avenger Class"
   },
   "5641540": {
     "parent": 4066520,
@@ -348691,6 +348699,10 @@
     "parent": 5608340,
     "name": "Little Kingdom Xiangqi - Outfit Pack"
   },
+  "5684510": {
+    "parent": 5402860,
+    "name": "勇者喵傳說 - 咩咩"
+  },
   "5685090": {
     "parent": 5335850,
     "name": "Idle Abyss Princesses - The Abyss Spire"
@@ -348698,6 +348710,26 @@
   "5686450": {
     "parent": 5125140,
     "name": "Gods of Eternity: Sex & Death - Supporter Pack"
+  },
+  "5687320": {
+    "parent": 1470810,
+    "name": "Plushy Store Tidy Up - Plushy Parade"
+  },
+  "5687330": {
+    "parent": 1470810,
+    "name": "Plushy Store Tidy Up - Shop Shift"
+  },
+  "5687340": {
+    "parent": 1470810,
+    "name": "Plushy Store Tidy Up - Costume Party"
+  },
+  "5687350": {
+    "parent": 1470810,
+    "name": "Plushy Store Tidy Up - Weekend Wardrobe"
+  },
+  "5687360": {
+    "parent": 1470810,
+    "name": "Plushy Store Tidy Up - Style Studio"
   },
   "5689960": {
     "parent": 42220,
@@ -348731,6 +348763,10 @@
     "parent": 5323250,
     "name": "Starfall Defense - Supernova Crown Pack"
   },
+  "5694340": {
+    "parent": 4229780,
+    "name": "Never Clean - Supporter Pack"
+  },
   "5694580": {
     "parent": 4188150,
     "name": "Atomic Brain Bronze Edition"
@@ -348750,6 +348786,14 @@
   "5694870": {
     "parent": 2328760,
     "name": "Pinball FX - Williams™ Pinball Volume 11"
+  },
+  "5695210": {
+    "parent": 5403780,
+    "name": "Punch Riot - Character Creator Pack"
+  },
+  "5695880": {
+    "parent": 5694330,
+    "name": "Gensokyo Desktop Parade - Wind, Earth & Sky"
   },
   "5695970": {
     "parent": 4517570,
