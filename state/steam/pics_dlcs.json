@@ -348183,6 +348183,10 @@
     "parent": 4783980,
     "name": "GUNBOAT-8 - Supporter Pack"
   },
+  "5637410": {
+    "parent": 1552060,
+    "name": "Stocking up on Murder (Xmas Special)"
+  },
   "5638610": {
     "parent": 5622900,
     "name": "Protect Your Postcode: Rockmen From Mars - North America Maps"
@@ -348279,6 +348283,14 @@
     "parent": 5617310,
     "name": "Femboy Futa Vampire Wallpaper Pack"
   },
+  "5645660": {
+    "parent": 5481140,
+    "name": "Geometry Platforms: Starter Pack"
+  },
+  "5645670": {
+    "parent": 5481140,
+    "name": "Geometry Platforms: Explorer Pack"
+  },
   "5645680": {
     "parent": 5481140,
     "name": "Geometry Platforms: Vanguard Pack"
@@ -348371,6 +348383,14 @@
     "parent": 4463520,
     "name": "Moomin: Midsummer Madness - Wallpaper Pack"
   },
+  "5652980": {
+    "parent": 5507290,
+    "name": "Oceans Empire: Twilight of Sail - The Unwritten Name"
+  },
+  "5652990": {
+    "parent": 5507290,
+    "name": "Oceans Empire: Twilight of Sail - The Priced Name"
+  },
   "5653070": {
     "parent": 5528050,
     "name": "Iris Studio - Iris Agent"
@@ -348394,6 +348414,10 @@
   "5655060": {
     "parent": 5405820,
     "name": "Moonbow - Supporter Pack"
+  },
+  "5655470": {
+    "parent": 5655440,
+    "name": "Neon Lancer: Sol-Sentient"
   },
   "5655930": {
     "parent": 1196310,
@@ -348434,6 +348458,10 @@
   "5661670": {
     "parent": 3161250,
     "name": "Bleeding Nightmare - Supporter Pack"
+  },
+  "5661900": {
+    "parent": 5528050,
+    "name": "Iris Studio - Iris SFX"
   },
   "5662880": {
     "parent": 5524760,
@@ -348555,6 +348583,10 @@
     "parent": 5053040,
     "name": "Sexception: The Dark Seeds Supporter Pack"
   },
+  "5672850": {
+    "parent": 5605740,
+    "name": "Cyber Squad - Supporter Edition"
+  },
   "5674500": {
     "parent": 4233260,
     "name": "Cybersoul: Mythic Mainframe"
@@ -348618,6 +348650,14 @@
   "5677270": {
     "parent": 5676670,
     "name": "Questwing - Warlock"
+  },
+  "5677460": {
+    "parent": 5671300,
+    "name": "Meme City Mayhem Gold Edition"
+  },
+  "5677470": {
+    "parent": 5671300,
+    "name": "Meme City Mayhem Silver Edition"
   },
   "5677720": {
     "parent": 4968700,
@@ -348731,6 +348771,10 @@
     "parent": 5178700,
     "name": "Fifty Depths Beneath Knossos: The Minotaur's Maze"
   },
+  "5700910": {
+    "parent": 2940010,
+    "name": "Village Slut Transformation — Supporter Pack: Walkthrough & Wallpapers"
+  },
   "5701040": {
     "parent": 572710,
     "name": "Nancy Drew®: Labyrinth of Lies Strategy Guide"
@@ -348827,6 +348871,10 @@
     "parent": 5584830,
     "name": "Case Unknown: The Complete Files - The True Crime Files"
   },
+  "5765220": {
+    "parent": 5466570,
+    "name": "賴瑞的調酒研究室 - 手機版通行證"
+  },
   "5766450": {
     "parent": 5361370,
     "name": "The Theory of Humanity: Zombie DLC"
@@ -348839,9 +348887,25 @@
     "parent": 4955970,
     "name": "Epoch Vault: Archive No. 02 — Titanic"
   },
+  "5769290": {
+    "parent": 4321430,
+    "name": "GamingPulsePRO — Offline Translation Pack: Fast"
+  },
+  "5769300": {
+    "parent": 4321430,
+    "name": "GamingPulsePRO — Offline Translation Pack: Accurate"
+  },
+  "5769310": {
+    "parent": 4321430,
+    "name": "GamingPulsePRO — Offline Translation Pack: Max"
+  },
   "5771050": {
     "parent": 4646160,
     "name": "VR180 SyncPro - VR Video Library"
+  },
+  "5771170": {
+    "parent": 4321430,
+    "name": "GamingPulsePRO — Offline Translation Pack: Speech"
   },
   "5771180": {
     "parent": 5452650,
