@@ -347903,6 +347903,22 @@
     "parent": 1038450,
     "name": "Nancy Drew®: Midnight in Salem Strategy Guide"
   },
+  "5619380": {
+    "parent": 5550620,
+    "name": "DarkSpace - K'Luth Hull Pack"
+  },
+  "5619400": {
+    "parent": 5550620,
+    "name": "DarkSpace - Complete Hull Pack"
+  },
+  "5619410": {
+    "parent": 5550620,
+    "name": "DarkSpace - UGTO Hull Pack"
+  },
+  "5619420": {
+    "parent": 5550620,
+    "name": "DarkSpace - ICC Hull Pack"
+  },
   "5619450": {
     "parent": 31900,
     "name": "Nancy Drew®: The Creature of Kapu Cave Strategy Guide"
@@ -348263,6 +348279,50 @@
     "parent": 5402860,
     "name": "勇者喵傳說 - 神奇建築師-雷邇"
   },
+  "5642980": {
+    "parent": 5638830,
+    "name": "VVid - Office Devices 3D Pack"
+  },
+  "5643000": {
+    "parent": 5638830,
+    "name": "VVid - Cyber 3D Pack"
+  },
+  "5643010": {
+    "parent": 5638830,
+    "name": "VVid - Fantasy 3D Pack"
+  },
+  "5643040": {
+    "parent": 5638830,
+    "name": "VVid - Space 3D Pack"
+  },
+  "5643050": {
+    "parent": 5638830,
+    "name": "VVid - Military 3D Pack"
+  },
+  "5643080": {
+    "parent": 5638830,
+    "name": "VVid - Streamer Pack"
+  },
+  "5643090": {
+    "parent": 5638830,
+    "name": "VVid - Nature 3D Pack"
+  },
+  "5643100": {
+    "parent": 5638830,
+    "name": "VVid - Food 3D Pack"
+  },
+  "5643110": {
+    "parent": 5638830,
+    "name": "VVid - Music 3D Pack"
+  },
+  "5643120": {
+    "parent": 5638830,
+    "name": "VVid - Retro Arcade 3D Pack"
+  },
+  "5643130": {
+    "parent": 5638830,
+    "name": "VVid - Motion Titles Pack"
+  },
   "5643150": {
     "parent": 2889200,
     "name": "ZJ the Ball Challenge (Level 1C)"
@@ -348322,6 +348382,10 @@
   "5647470": {
     "parent": 4461460,
     "name": "Fantasy Blacksmith Simulator - Hellsmiths Outfits Pack"
+  },
+  "5647550": {
+    "parent": 3071240,
+    "name": "Voodoo Fishin' - The Drowned Quarter"
   },
   "5647660": {
     "parent": 2274120,
@@ -348451,6 +348515,10 @@
     "parent": 5454740,
     "name": "BubbleStory"
   },
+  "5657590": {
+    "parent": 3603420,
+    "name": "Seven Nexus Guidebook"
+  },
   "5658480": {
     "parent": 3081280,
     "name": "Wretch: Divine Ascent-周年豪华皮肤包"
@@ -348474,6 +348542,10 @@
   "5660750": {
     "parent": 5597250,
     "name": "The Witch Is Out - The Winter Attic"
+  },
+  "5661430": {
+    "parent": 3820000,
+    "name": "BOT.VINNIK Chess Masters Academy - Supporter Pack (Teacher Skins, Tactics Handbook and More!)"
   },
   "5661670": {
     "parent": 3161250,
@@ -348607,6 +348679,10 @@
     "parent": 5605740,
     "name": "Cyber Squad - Supporter Edition"
   },
+  "5673260": {
+    "parent": 5479230,
+    "name": "打工环游记 - 环轨星站"
+  },
   "5674500": {
     "parent": 4233260,
     "name": "Cybersoul: Mythic Mainframe"
@@ -348699,6 +348775,10 @@
     "parent": 5652730,
     "name": "Jackpot Junction - Supporter Pack"
   },
+  "5680690": {
+    "parent": 3820000,
+    "name": "BOT.VINNIK Chess Masters Academy - Winning Patterns"
+  },
   "5682100": {
     "parent": 3024870,
     "name": "WallpaperLab - Advanced mode"
@@ -348775,6 +348855,10 @@
     "parent": 5323250,
     "name": "Starfall Defense - Supernova Crown Pack"
   },
+  "5693500": {
+    "parent": 4022490,
+    "name": "Exit Dream - Supporter Pack"
+  },
   "5694340": {
     "parent": 4229780,
     "name": "Never Clean - Supporter Pack"
@@ -348803,6 +348887,10 @@
     "parent": 5403780,
     "name": "Punch Riot - Character Creator Pack"
   },
+  "5695330": {
+    "parent": 5563130,
+    "name": "Too Fun - Supporter Pack"
+  },
   "5695880": {
     "parent": 5694330,
     "name": "Gensokyo Desktop Parade - Wind, Earth & Sky"
@@ -348810,6 +348898,10 @@
   "5695970": {
     "parent": 4517570,
     "name": "STARCULT Night Twisted Age - Digital Artbook"
+  },
+  "5696190": {
+    "parent": 4824220,
+    "name": "Meltdown Crew - Supporter Pack"
   },
   "5696970": {
     "parent": 5694290,
@@ -348895,6 +348987,10 @@
     "parent": 5016920,
     "name": "Hearthpiece - Dog Pictures"
   },
+  "5734510": {
+    "parent": 5631940,
+    "name": "Aotera – Founder Pack"
+  },
   "5734870": {
     "parent": 1142870,
     "name": "Hentai Fight Club - Masked Fighters"
@@ -348914,6 +349010,14 @@
   "5736510": {
     "parent": 4706390,
     "name": "Adventures Online: Gold Founder Upgrade"
+  },
+  "5738650": {
+    "parent": 4972120,
+    "name": "Y2K Meter - Supporter Pack"
+  },
+  "5745620": {
+    "parent": 3075390,
+    "name": "CZO: Ultimate Edition"
   },
   "5760370": {
     "parent": 4084710,
@@ -348955,6 +349059,14 @@
     "parent": 4321430,
     "name": "GamingPulsePRO — Offline Translation Pack: Max"
   },
+  "5770810": {
+    "parent": 5016990,
+    "name": "Desktop Forge - Supporter Pack"
+  },
+  "5770890": {
+    "parent": 5016990,
+    "name": "Desktop Forge - Starter Pack"
+  },
   "5771050": {
     "parent": 4646160,
     "name": "VR180 SyncPro - VR Video Library"
@@ -348975,8 +349087,16 @@
     "parent": 4084710,
     "name": "Rayman Legends Retold - Deluxe Upgrade Pack - Ubisoft Activation"
   },
+  "5778060": {
+    "parent": 4885100,
+    "name": "KeyPet - Zhu Ge Liang"
+  },
   "5779200": {
     "parent": 4018550,
     "name": "Cat Isle Supporter Pack"
+  },
+  "5793080": {
+    "parent": 3935200,
+    "name": "North Pole Workshop - Supporter Pack"
   }
 }
