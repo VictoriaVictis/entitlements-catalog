@@ -347623,6 +347623,10 @@
     "parent": 1904160,
     "name": "Trainz Plus DLC - NMBS Eurofima Bc Pack"
   },
+  "5607650": {
+    "parent": 5590730,
+    "name": "HONKSHOT - Supporter Pack"
+  },
   "5607950": {
     "parent": 5352660,
     "name": "Arrange & Restore – Starter Companions"
@@ -347982,6 +347986,14 @@
   "5626650": {
     "parent": 2743460,
     "name": "Granvir - Vital Shell Parts Pack"
+  },
+  "5627140": {
+    "parent": 5627090,
+    "name": "Rumblify Pro"
+  },
+  "5627160": {
+    "parent": 5627090,
+    "name": "Rumblify Supporter Pack"
   },
   "5627280": {
     "parent": 1358830,
@@ -348955,8 +348967,16 @@
     "parent": 5452650,
     "name": "Draemony - Ancestral Auras"
   },
+  "5774690": {
+    "parent": 5453960,
+    "name": "Jardim das Horas"
+  },
   "5777650": {
     "parent": 4084710,
     "name": "Rayman Legends Retold - Deluxe Upgrade Pack - Ubisoft Activation"
+  },
+  "5779200": {
+    "parent": 4018550,
+    "name": "Cat Isle Supporter Pack"
   }
 }
