@@ -348187,6 +348187,10 @@
     "parent": 5104500,
     "name": "Own The Map - Japan Houses"
   },
+  "5635830": {
+    "parent": 5495480,
+    "name": "Red Veil - Act II: The Spire"
+  },
   "5636220": {
     "parent": 4654450,
     "name": "SOS! Love~Controlled Love Link"
@@ -348363,6 +348367,10 @@
     "parent": 5617310,
     "name": "Femboy Futa Vampire Wallpaper Pack"
   },
+  "5644850": {
+    "parent": 5641330,
+    "name": "Nobunaga Arena - Premium"
+  },
   "5645660": {
     "parent": 5481140,
     "name": "Geometry Platforms: Starter Pack"
@@ -348490,6 +348498,10 @@
   "5654570": {
     "parent": 3218710,
     "name": "Everlusting Life - Autumn Mascot Ula"
+  },
+  "5654610": {
+    "parent": 3123420,
+    "name": "SpaceWander-NavigatorProject Digital Artbook"
   },
   "5654770": {
     "parent": 5036480,
@@ -348639,6 +348651,10 @@
     "parent": 5478680,
     "name": "Pixel Pause - Cozy Winter Pack"
   },
+  "5667940": {
+    "parent": 5478680,
+    "name": "Pixel Pause - Cozy Cats Pack"
+  },
   "5668820": {
     "parent": 5657450,
     "name": "Tree-mendous Xmas - Supporter Pack Snowman Avatar"
@@ -348702,6 +348718,14 @@
   "5675730": {
     "parent": 5043180,
     "name": "CoasterWorks - Rocks & Wilderness"
+  },
+  "5676190": {
+    "parent": 5238690,
+    "name": "Idle Legions - Golden Qilin"
+  },
+  "5676200": {
+    "parent": 5238690,
+    "name": "Idle Legions - 30 Pet Stones"
   },
   "5676250": {
     "parent": 5655550,
@@ -348783,6 +348807,18 @@
     "parent": 3024870,
     "name": "WallpaperLab - Advanced mode"
   },
+  "5683050": {
+    "parent": 5238690,
+    "name": "Idle Legions - Phoenix Archer Skin"
+  },
+  "5683060": {
+    "parent": 5238690,
+    "name": "Idle Legions - Storm Berserker Skin"
+  },
+  "5683070": {
+    "parent": 5238690,
+    "name": "Idle Legions - Abyss Knight Paladin Skin"
+  },
   "5683520": {
     "parent": 1827980,
     "name": "Idle Spiral - Shadow Play Fusion"
@@ -348802,6 +348838,10 @@
   "5686450": {
     "parent": 5125140,
     "name": "Gods of Eternity: Sex & Death - Supporter Pack"
+  },
+  "5687210": {
+    "parent": 3444810,
+    "name": "Wonderfall - Supporter Pack"
   },
   "5687320": {
     "parent": 1470810,
@@ -348858,6 +348898,10 @@
   "5693500": {
     "parent": 4022490,
     "name": "Exit Dream - Supporter Pack"
+  },
+  "5693520": {
+    "parent": 5464560,
+    "name": "HordeNight 1996 - Animal Skin Pack"
   },
   "5694340": {
     "parent": 4229780,
@@ -348979,9 +349023,17 @@
     "parent": 4725220,
     "name": "Slice of Fortune - Supporter Pack"
   },
+  "5715160": {
+    "parent": 3929970,
+    "name": "Cave Crave VR: Bloodveil Pack"
+  },
   "5716710": {
     "parent": 2761670,
     "name": "不祥之夜：回魂 - 冬美"
+  },
+  "5728420": {
+    "parent": 4842670,
+    "name": "PC FISH - Winter Wonderland Pack"
   },
   "5733490": {
     "parent": 5016920,
@@ -349095,8 +349147,64 @@
     "parent": 4018550,
     "name": "Cat Isle Supporter Pack"
   },
+  "5782340": {
+    "parent": 5641170,
+    "name": "Idle Isle - City"
+  },
+  "5782350": {
+    "parent": 5641170,
+    "name": "Idle Isle - Rail"
+  },
+  "5782360": {
+    "parent": 5641170,
+    "name": "Idle Isle - Farm"
+  },
+  "5782380": {
+    "parent": 5641170,
+    "name": "Idle Isle - Port"
+  },
+  "5782400": {
+    "parent": 5641170,
+    "name": "Idle Isle - Flight"
+  },
+  "5782420": {
+    "parent": 5641170,
+    "name": "Idle Isle - Moon"
+  },
+  "5782430": {
+    "parent": 5641170,
+    "name": "Idle Isle - Park"
+  },
+  "5782440": {
+    "parent": 5641170,
+    "name": "Idle Isle - Canal"
+  },
+  "5782450": {
+    "parent": 5641170,
+    "name": "Idle Isle - Reef"
+  },
+  "5782470": {
+    "parent": 5641170,
+    "name": "Idle Isle - Circuit"
+  },
+  "5782480": {
+    "parent": 5641170,
+    "name": "Idle Isle - Angler"
+  },
+  "5782490": {
+    "parent": 5641170,
+    "name": "Idle Isle - Links"
+  },
+  "5782500": {
+    "parent": 5641170,
+    "name": "Idle Isle - Zoo"
+  },
   "5793080": {
     "parent": 3935200,
     "name": "North Pole Workshop - Supporter Pack"
+  },
+  "5802830": {
+    "parent": 5641170,
+    "name": "Idle Isle - Tropic"
   }
 }
