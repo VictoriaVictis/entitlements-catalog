@@ -348455,6 +348455,10 @@
     "parent": 2528800,
     "name": "Talents - Background Images Pack"
   },
+  "5651300": {
+    "parent": 3301840,
+    "name": "凡修—自动服丹"
+  },
   "5651420": {
     "parent": 5200620,
     "name": "Dungeonbound: Supporter Pack"
@@ -349023,6 +349027,10 @@
     "parent": 4725220,
     "name": "Slice of Fortune - Supporter Pack"
   },
+  "5707280": {
+    "parent": 5454350,
+    "name": "Mallet Knights: The Puck of Destiny - Golden Pack"
+  },
   "5715160": {
     "parent": 3929970,
     "name": "Cave Crave VR: Bloodveil Pack"
@@ -349030,6 +349038,10 @@
   "5716710": {
     "parent": 2761670,
     "name": "不祥之夜：回魂 - 冬美"
+  },
+  "5717910": {
+    "parent": 5164090,
+    "name": "Professional License"
   },
   "5728420": {
     "parent": 4842670,
@@ -349099,6 +349111,10 @@
     "parent": 4955970,
     "name": "Epoch Vault: Archive No. 02 — Titanic"
   },
+  "5768850": {
+    "parent": 5044240,
+    "name": "InkQuest – Exporter for Android™"
+  },
   "5769290": {
     "parent": 4321430,
     "name": "GamingPulsePRO — Offline Translation Pack: Fast"
@@ -349110,6 +349126,10 @@
   "5769310": {
     "parent": 4321430,
     "name": "GamingPulsePRO — Offline Translation Pack: Max"
+  },
+  "5770010": {
+    "parent": 2439600,
+    "name": "Priotity Queue"
   },
   "5770810": {
     "parent": 5016990,
@@ -349203,8 +349223,16 @@
     "parent": 3935200,
     "name": "North Pole Workshop - Supporter Pack"
   },
+  "5799110": {
+    "parent": 674140,
+    "name": "Bugsnax - 4K Texture Pack"
+  },
   "5802830": {
     "parent": 5641170,
     "name": "Idle Isle - Tropic"
+  },
+  "5803460": {
+    "parent": 1266470,
+    "name": "Real VR Fishing - Polar Opposites DLC"
   }
 }
