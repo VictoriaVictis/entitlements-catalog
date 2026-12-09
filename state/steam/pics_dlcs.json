@@ -348467,6 +348467,10 @@
     "parent": 5640860,
     "name": "Epeiros: Your Story"
   },
+  "5651750": {
+    "parent": 2882340,
+    "name": "Mountain Legends 3 - Full Game Unlock"
+  },
   "5651890": {
     "parent": 5123580,
     "name": "Alienshire - Supporter Pack"
@@ -348743,6 +348747,10 @@
     "parent": 3673110,
     "name": "Don't Splash! - FUNROOMS"
   },
+  "5676550": {
+    "parent": 3673110,
+    "name": "Backrooms Prop Hunt - FUNROOMS"
+  },
   "5676690": {
     "parent": 5671300,
     "name": "Meme City Mayhem Deluxe Edition"
@@ -348834,6 +348842,10 @@
   "5684510": {
     "parent": 5402860,
     "name": "勇者喵傳說 - 咩咩"
+  },
+  "5684940": {
+    "parent": 3929470,
+    "name": "Warhounds - Sea of Pirates"
   },
   "5685090": {
     "parent": 5335850,
@@ -348951,6 +348963,10 @@
     "parent": 4824220,
     "name": "Meltdown Crew - Supporter Pack"
   },
+  "5696350": {
+    "parent": 3649840,
+    "name": "忙しい方のためのゾンビポリス"
+  },
   "5696970": {
     "parent": 5694290,
     "name": "Little Kingdom Shogi - Outfit Pack"
@@ -348958,6 +348974,10 @@
   "5697260": {
     "parent": 5372790,
     "name": "迷你电网：专家模式DLC"
+  },
+  "5697400": {
+    "parent": 4651960,
+    "name": "Quest Quest - Digital Art Pack"
   },
   "5697430": {
     "parent": 5425700,
@@ -348990,6 +349010,10 @@
   "5701860": {
     "parent": 210230,
     "name": "Nancy Drew®: Tomb of the Lost Queen Strategy Guide"
+  },
+  "5702560": {
+    "parent": 3974110,
+    "name": "Suitcase Stories - Supporter Pack"
   },
   "5702730": {
     "parent": 4599500,
@@ -349030,6 +349054,14 @@
   "5707280": {
     "parent": 5454350,
     "name": "Mallet Knights: The Puck of Destiny - Golden Pack"
+  },
+  "5713890": {
+    "parent": 5167550,
+    "name": "MAR: Millions Are Rising - War Paint Supporter Pack"
+  },
+  "5715110": {
+    "parent": 1957780,
+    "name": "Ghost Recon DLC"
   },
   "5715160": {
     "parent": 3929970,
@@ -349219,20 +349251,80 @@
     "parent": 5641170,
     "name": "Idle Isle - Zoo"
   },
+  "5783050": {
+    "parent": 1285180,
+    "name": "Maneuver Warfare - Mission Pack Peiper in the Ardennes"
+  },
+  "5789820": {
+    "parent": 5196090,
+    "name": "Ability Roulette - Last Round Express - #1 Blackmere Case"
+  },
+  "5789990": {
+    "parent": 5567360,
+    "name": "Summonforge: Forge Prestige Pack"
+  },
+  "5791730": {
+    "parent": 5074880,
+    "name": "FPS Performance Lab - Coach"
+  },
   "5793080": {
     "parent": 3935200,
     "name": "North Pole Workshop - Supporter Pack"
+  },
+  "5796190": {
+    "parent": 5196090,
+    "name": "Ability Roulette - Last Round Express - Multiplayer"
+  },
+  "5796200": {
+    "parent": 5196090,
+    "name": "Ability Roulette - Last Round Express - Night Express Bosses"
   },
   "5799110": {
     "parent": 674140,
     "name": "Bugsnax - 4K Texture Pack"
   },
+  "5801970": {
+    "parent": 5045040,
+    "name": "Traymon World - Convenience Pack II"
+  },
   "5802830": {
     "parent": 5641170,
     "name": "Idle Isle - Tropic"
   },
+  "5803440": {
+    "parent": 307960,
+    "name": "IL-2 Sturmovik: Autumn of War Campaign"
+  },
   "5803460": {
     "parent": 1266470,
     "name": "Real VR Fishing - Polar Opposites DLC"
+  },
+  "5803660": {
+    "parent": 223750,
+    "name": "DCS: F-104 by Aerges"
+  },
+  "5804370": {
+    "parent": 5352440,
+    "name": "RETURN TO 1990 - Jaehyuk's Story 1: The Third Son"
+  },
+  "5804380": {
+    "parent": 5352440,
+    "name": "RETURN TO 1990 - Jaehyuk's Story 2: The Pushed-Out Grandson"
+  },
+  "5806580": {
+    "parent": 2273500,
+    "name": "JOIN tiles - Tile Panels"
+  },
+  "5806590": {
+    "parent": 2273500,
+    "name": "JOIN tiles - Stained Glass"
+  },
+  "5813370": {
+    "parent": 5259270,
+    "name": "Agastache Rugosa - First Contact"
+  },
+  "5817170": {
+    "parent": 5567360,
+    "name": "Summonforge: Aura Pack"
   }
 }
