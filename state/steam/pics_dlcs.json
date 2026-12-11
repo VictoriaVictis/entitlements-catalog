@@ -348731,6 +348731,10 @@
     "parent": 1892370,
     "name": "Riding to Bounce City - Christmas set B"
   },
+  "5664580": {
+    "parent": 2359470,
+    "name": "Strayed - Carbon Fiber"
+  },
   "5664830": {
     "parent": 4360440,
     "name": "Blockus Party - After Dark"
@@ -348814,6 +348818,10 @@
   "5667350": {
     "parent": 2738170,
     "name": "Edge of Memories - Digital Artbook"
+  },
+  "5667550": {
+    "parent": 4941590,
+    "name": "Desktop Drill - Supporter Pack"
   },
   "5667760": {
     "parent": 3173780,
@@ -349023,6 +349031,18 @@
     "parent": 5402860,
     "name": "勇者喵傳說 - 咩咩"
   },
+  "5684870": {
+    "parent": 3063750,
+    "name": "Pixel Dungeon VR - S-Rank Hunter Frost Bundle"
+  },
+  "5684880": {
+    "parent": 3063750,
+    "name": "Pixel Dungeon VR - S-Rank Hunter Blood Bundle"
+  },
+  "5684890": {
+    "parent": 3063750,
+    "name": "Pixel Dungeon VR - S-Rank Hunter All In One Bundle"
+  },
   "5684940": {
     "parent": 3929470,
     "name": "Warhounds - Sea of Pirates"
@@ -349030,6 +349050,10 @@
   "5685090": {
     "parent": 5335850,
     "name": "Idle Abyss Princesses - The Abyss Spire"
+  },
+  "5685220": {
+    "parent": 1364210,
+    "name": "City Bus Manager - Tram Expansion"
   },
   "5686450": {
     "parent": 5125140,
@@ -349159,6 +349183,18 @@
     "parent": 3649840,
     "name": "忙しい方のためのゾンビポリス"
   },
+  "5696510": {
+    "parent": 5696480,
+    "name": "Halloween Hellweave - Little Panda"
+  },
+  "5696520": {
+    "parent": 5696480,
+    "name": "Halloween Hellweave - Little Shark"
+  },
+  "5696530": {
+    "parent": 5696480,
+    "name": "Halloween Hellweave - Little Hotdog"
+  },
   "5696970": {
     "parent": 5694290,
     "name": "Little Kingdom Shogi - Outfit Pack"
@@ -349251,6 +349287,10 @@
     "parent": 5454350,
     "name": "Mallet Knights: The Puck of Destiny - Golden Pack"
   },
+  "5708330": {
+    "parent": 2808930,
+    "name": "Lust Goddess — Mascot Veil"
+  },
   "5713380": {
     "parent": 5187420,
     "name": "Merge The Kitty - Pinky Cats Collection"
@@ -349302,6 +349342,10 @@
   "5733850": {
     "parent": 5733780,
     "name": "Lewd Manager : Great North Extra Cast"
+  },
+  "5734500": {
+    "parent": 5631940,
+    "name": "Aotera – Full Campaign"
   },
   "5734510": {
     "parent": 5631940,
@@ -349411,6 +349455,10 @@
     "parent": 4084710,
     "name": "Rayman Origins Enhanced - Ubisoft Connect Activation"
   },
+  "5761600": {
+    "parent": 5662370,
+    "name": "另一件呢？ - 伙伴衣橱支持者包"
+  },
   "5761660": {
     "parent": 4315530,
     "name": "Rayman Origins Enhanced Edition - Ubisoft Activation"
@@ -349430,6 +349478,10 @@
   "5763550": {
     "parent": 5670120,
     "name": "Femboy Futa Mansion Wallpaper Pack"
+  },
+  "5763800": {
+    "parent": 5681530,
+    "name": "Title 18: Cyprus Adventure"
   },
   "5765220": {
     "parent": 5466570,
@@ -349523,9 +349575,29 @@
     "parent": 5453960,
     "name": "Jardim das Horas"
   },
+  "5774800": {
+    "parent": 5774740,
+    "name": "DiceTop - Forge & Fortune Dice Set"
+  },
+  "5774810": {
+    "parent": 5774740,
+    "name": "DiceTop - Starfall Treasury Dice Set"
+  },
+  "5774820": {
+    "parent": 5774740,
+    "name": "DiceTop - Fire, Frost & Forest Dice Set"
+  },
+  "5774830": {
+    "parent": 5774740,
+    "name": "DiceTop - Supporter's Pack Dice Set"
+  },
   "5776270": {
     "parent": 5642040,
     "name": "BIDTOWN: Skyline"
+  },
+  "5776300": {
+    "parent": 4321430,
+    "name": "GamingPulsePRO — Offline Voice Pack"
   },
   "5777650": {
     "parent": 4084710,
@@ -349550,6 +349622,10 @@
   "5779790": {
     "parent": 3315060,
     "name": "Ledgerbound - Weftmas DLC"
+  },
+  "5780600": {
+    "parent": 3225730,
+    "name": "Umbra Lumen - Supporter Pack"
   },
   "5780720": {
     "parent": 5711210,
@@ -349607,9 +349683,17 @@
     "parent": 5641170,
     "name": "Idle Isle - Farm"
   },
+  "5782370": {
+    "parent": 2663170,
+    "name": "Jolly Good: Tea and Scones — Pleasantly Tipsy"
+  },
   "5782380": {
     "parent": 5641170,
     "name": "Idle Isle - Port"
+  },
+  "5782390": {
+    "parent": 2663170,
+    "name": "Jolly Good: Tea and Scones — An Extra Helping"
   },
   "5782400": {
     "parent": 5641170,
@@ -349659,6 +349743,10 @@
     "parent": 3438100,
     "name": "Lustful Fingers - Sandbox Mode"
   },
+  "5787370": {
+    "parent": 5076310,
+    "name": "Cry Wolf - Premium Pack"
+  },
   "5789820": {
     "parent": 5196090,
     "name": "Ability Roulette - Last Round Express - #1 Blackmere Case"
@@ -349666,6 +349754,10 @@
   "5789990": {
     "parent": 5567360,
     "name": "Summonforge: Forge Prestige Pack"
+  },
+  "5790180": {
+    "parent": 5673210,
+    "name": "Multiversal Conquest - Supporter Pack"
   },
   "5791730": {
     "parent": 5074880,
@@ -349686,6 +349778,10 @@
   "5796200": {
     "parent": 5196090,
     "name": "Ability Roulette - Last Round Express - Night Express Bosses"
+  },
+  "5796390": {
+    "parent": 5587300,
+    "name": "Run and Fun - Christmas Pack"
   },
   "5798050": {
     "parent": 5071950,
@@ -349723,6 +349819,10 @@
     "parent": 5352440,
     "name": "RETURN TO 1990 - Jaehyuk's Story 2: The Pushed-Out Grandson"
   },
+  "5804470": {
+    "parent": 3054950,
+    "name": "Frost Survival VR - Holiday Gift"
+  },
   "5804480": {
     "parent": 3054950,
     "name": "Frost Survival VR - Northern Hall Pack"
@@ -349758,5 +349858,9 @@
   "5817180": {
     "parent": 5567360,
     "name": "Summonforge: Battle Effects Pack"
+  },
+  "5823280": {
+    "parent": 4934790,
+    "name": "Desktop Fighter - Depot Expansion"
   }
 }
