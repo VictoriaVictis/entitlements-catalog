@@ -348883,6 +348883,30 @@
     "parent": 5479230,
     "name": "打工环游记 - 环轨星站"
   },
+  "5673850": {
+    "parent": 5573660,
+    "name": "VehicleLog - Advanced Map (North America)"
+  },
+  "5673860": {
+    "parent": 5573660,
+    "name": "VehicleLog - Advanced Map (South America)"
+  },
+  "5673880": {
+    "parent": 5573660,
+    "name": "VehicleLog - Advanced Map (Africa)"
+  },
+  "5673890": {
+    "parent": 5573660,
+    "name": "VehicleLog - Advanced Map (Asia)"
+  },
+  "5673900": {
+    "parent": 5573660,
+    "name": "VehicleLog - Advanced Map (Australia)"
+  },
+  "5673910": {
+    "parent": 5573660,
+    "name": "VehicleLog - Advanced Map (Europe)"
+  },
   "5674500": {
     "parent": 4233260,
     "name": "Cybersoul: Mythic Mainframe"
@@ -348890,6 +348914,10 @@
   "5675390": {
     "parent": 4479130,
     "name": "Defeated by Tentacles: Elven Pack"
+  },
+  "5675640": {
+    "parent": 5657400,
+    "name": "TRACK RECORD: Music Career Tycoon - SUPPORTER PACK"
   },
   "5675700": {
     "parent": 5043180,
@@ -349002,6 +349030,14 @@
   "5680900": {
     "parent": 3675870,
     "name": "Ray's Hotel Adventure's Artbook"
+  },
+  "5680920": {
+    "parent": 5676030,
+    "name": "BanditBox: Plus"
+  },
+  "5680930": {
+    "parent": 5676030,
+    "name": "BanditBox: Pro"
   },
   "5682100": {
     "parent": 3024870,
@@ -349467,6 +349503,18 @@
     "parent": 5584830,
     "name": "Case Unknown: The Complete Files - The True Crime Files"
   },
+  "5762380": {
+    "parent": 4933740,
+    "name": "榜一模拟器飞行嘉宾：冰糖"
+  },
+  "5762400": {
+    "parent": 4933740,
+    "name": "榜一模拟器飞行嘉宾：昭君"
+  },
+  "5762410": {
+    "parent": 4933740,
+    "name": "榜一模拟器飞行嘉宾：美琳"
+  },
   "5762520": {
     "parent": 4437270,
     "name": "The Last Embrace: Book One - 4K Client"
@@ -349671,6 +349719,10 @@
     "parent": 3796960,
     "name": "Elemental: Reforged - Destiny's Traditions"
   },
+  "5781470": {
+    "parent": 5578850,
+    "name": "Rizz The Goth Girl 🖤 - WALLPAPERS🔞"
+  },
   "5782340": {
     "parent": 5641170,
     "name": "Idle Isle - City"
@@ -349742,6 +349794,10 @@
   "5783310": {
     "parent": 3438100,
     "name": "Lustful Fingers - Sandbox Mode"
+  },
+  "5786100": {
+    "parent": 4321950,
+    "name": "My Type of Goblin: A Climbing ASDFenture - Supporter Package"
   },
   "5787370": {
     "parent": 5076310,
@@ -349862,5 +349918,13 @@
   "5823280": {
     "parent": 4934790,
     "name": "Desktop Fighter - Depot Expansion"
+  },
+  "5823440": {
+    "parent": 5507600,
+    "name": "NanaType - Free Expansion Pack Vol.1"
+  },
+  "5830510": {
+    "parent": 3254800,
+    "name": "UnepicTale - Wallpapers"
   }
 }
