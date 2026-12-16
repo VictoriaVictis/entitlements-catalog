@@ -349319,6 +349319,10 @@
     "parent": 4725220,
     "name": "Slice of Fortune - Supporter Pack"
   },
+  "5706460": {
+    "parent": 3216520,
+    "name": "Sandcastle - Supporter Pack"
+  },
   "5707100": {
     "parent": 3456660,
     "name": "PAYDAY: Aces High - Weapon: Model 34 Classic and variants"
@@ -349379,6 +349383,10 @@
     "parent": 251570,
     "name": "The Watcher Helmet 02"
   },
+  "5711320": {
+    "parent": 5420420,
+    "name": "Indie Game Dev Handbook - Supporter Pack"
+  },
   "5713380": {
     "parent": 5187420,
     "name": "Merge The Kitty - Pinky Cats Collection"
@@ -349419,6 +349427,10 @@
     "parent": 5164090,
     "name": "Professional License"
   },
+  "5724460": {
+    "parent": 3391190,
+    "name": "OREBLAZE: Support the Dev"
+  },
   "5728420": {
     "parent": 4842670,
     "name": "PC FISH - Winter Wonderland Pack"
@@ -349426,6 +349438,10 @@
   "5731180": {
     "parent": 4740930,
     "name": "Legend of Defenders - Skin Pack I"
+  },
+  "5731930": {
+    "parent": 1369700,
+    "name": "Solar Expanse - Supporter Pack"
   },
   "5733490": {
     "parent": 5016920,
@@ -349659,6 +349675,10 @@
     "parent": 5452650,
     "name": "Draemony - Ancestral Auras"
   },
+  "5772310": {
+    "parent": 2893580,
+    "name": "AI-VJ - Anime DJ Visuals"
+  },
   "5772570": {
     "parent": 3645100,
     "name": "Grenouilles 4D: A Frog's Kiss"
@@ -349751,9 +349771,21 @@
     "parent": 669330,
     "name": "Mechabellum: Dieselpunk - Mustang Elite Battle Contract"
   },
+  "5777420": {
+    "parent": 3412160,
+    "name": "The House Always Wins - Luxury Car Paints"
+  },
+  "5777540": {
+    "parent": 4875060,
+    "name": "Rich List: The Order Supporter Pack"
+  },
   "5777650": {
     "parent": 4084710,
     "name": "Rayman Legends Retold - Deluxe Upgrade Pack - Ubisoft Activation"
+  },
+  "5777960": {
+    "parent": 3706810,
+    "name": "Electoral Carnage - FDR"
   },
   "5778060": {
     "parent": 4885100,
@@ -349915,9 +349947,21 @@
     "parent": 4198430,
     "name": "The Last Camp : Dawn - Future Weapon Bag"
   },
+  "5784600": {
+    "parent": 4729710,
+    "name": "Cooking Adventure : Hotel Street 02"
+  },
+  "5785310": {
+    "parent": 1272080,
+    "name": "PAYDAY 3: High-Tech Crimebond"
+  },
   "5786100": {
     "parent": 4321950,
     "name": "My Type of Goblin: A Climbing ASDFenture - Supporter Package"
+  },
+  "5787160": {
+    "parent": 3363560,
+    "name": "Shard Squad - Onyx"
   },
   "5787370": {
     "parent": 5076310,
@@ -349935,13 +349979,29 @@
     "parent": 5673210,
     "name": "Multiversal Conquest - Supporter Pack"
   },
+  "5790800": {
+    "parent": 3905450,
+    "name": "WheelMates - The Attic Trials"
+  },
   "5791730": {
     "parent": 5074880,
     "name": "FPS Performance Lab - Coach"
   },
+  "5792340": {
+    "parent": 3204320,
+    "name": "Madame Bobine's Treasure"
+  },
   "5793080": {
     "parent": 3935200,
     "name": "North Pole Workshop - Supporter Pack"
+  },
+  "5793170": {
+    "parent": 4149910,
+    "name": "Guildamation - Maid Appearance"
+  },
+  "5793180": {
+    "parent": 4149910,
+    "name": "Guildamation - Christmas Appearance"
   },
   "5794130": {
     "parent": 5630870,
@@ -349962,6 +350022,18 @@
   "5798050": {
     "parent": 5071950,
     "name": "Milk Homestead: Futa Morgan"
+  },
+  "5798880": {
+    "parent": 895400,
+    "name": "Deadside \"Pixel Forest\" Skin Set"
+  },
+  "5798890": {
+    "parent": 895400,
+    "name": "Deadside \"Anarchy\" Skin Set"
+  },
+  "5798900": {
+    "parent": 895400,
+    "name": "Deadside \"Fiery Ghost\" Skin Set"
   },
   "5799110": {
     "parent": 674140,
@@ -350051,6 +350123,10 @@
     "parent": 5259270,
     "name": "Agastache Rugosa - First Contact"
   },
+  "5814960": {
+    "parent": 2560840,
+    "name": "Steel Aces - Soviet Launch Pack"
+  },
   "5816680": {
     "parent": 4347770,
     "name": "Fiets-Together Supporter Pack"
@@ -350067,13 +350143,37 @@
     "parent": 5567360,
     "name": "Summonforge: Battle Effects Pack"
   },
+  "5819590": {
+    "parent": 1014130,
+    "name": "Jitsumi's Game Booster - Supporter Pack"
+  },
+  "5819600": {
+    "parent": 1014130,
+    "name": "Jitsumi's Game Booster - Supporter+ Pack"
+  },
   "5820470": {
     "parent": 2761670,
     "name": "不祥之夜：回魂 - 晚棠"
   },
+  "5820940": {
+    "parent": 5632470,
+    "name": "Cartridge Garden - CARDAKURI"
+  },
+  "5821900": {
+    "parent": 3333670,
+    "name": "Mr. President - Supporter Pack (Portraits)"
+  },
   "5821920": {
     "parent": 2964550,
     "name": "VR Realms - Speech Pack"
+  },
+  "5822170": {
+    "parent": 5589330,
+    "name": "Dokimon Frontier - Maids and Bunny Girls"
+  },
+  "5822620": {
+    "parent": 5047340,
+    "name": "Calcio 98 – USA Soccer League 1998"
   },
   "5823280": {
     "parent": 4934790,
@@ -350083,9 +350183,29 @@
     "parent": 4934790,
     "name": "Desktop Fighter - Hero Pack"
   },
+  "5823430": {
+    "parent": 1829520,
+    "name": "Powerlust - Supporter Pack: 17 Armor Skins"
+  },
   "5823440": {
     "parent": 5507600,
     "name": "NanaType - Free Expansion Pack Vol.1"
+  },
+  "5824050": {
+    "parent": 5353370,
+    "name": "Animal Hunters - Four Kings"
+  },
+  "5828010": {
+    "parent": 4496300,
+    "name": "SeizeControl - Plugins"
+  },
+  "5828870": {
+    "parent": 4132210,
+    "name": "Zombie Hamsters - Christmas DLC"
+  },
+  "5828920": {
+    "parent": 4801600,
+    "name": "Yuanrong - Art & Wallpaper Pack"
   },
   "5830510": {
     "parent": 3254800,
@@ -350103,8 +350223,40 @@
     "parent": 4997370,
     "name": "CHESS2 - Supporter Pack 3"
   },
+  "5832960": {
+    "parent": 104900,
+    "name": "ORION: Prelude - Holiday Bundle"
+  },
+  "5838850": {
+    "parent": 1466060,
+    "name": "Tainted Grail: The Fall of Avalon - Tuathan Bonus Content"
+  },
+  "5839250": {
+    "parent": 5401070,
+    "name": "Kingdom of Pieces - Christmas Pack"
+  },
+  "5839700": {
+    "parent": 5132260,
+    "name": "Party Bros - Supporter Pack"
+  },
   "5840020": {
     "parent": 5596460,
     "name": "The Old Circle: Ecos da Masmorra – Monkey King"
+  },
+  "5842260": {
+    "parent": 2628800,
+    "name": "Brooks in Wild West - New Year Festival"
+  },
+  "5854760": {
+    "parent": 3833200,
+    "name": "Chest & Blade - AFK Pack"
+  },
+  "5854770": {
+    "parent": 3833200,
+    "name": "Chest & Blade - Treasure Pack"
+  },
+  "5854780": {
+    "parent": 3833200,
+    "name": "Chest & Blade - Workshop Pack"
   }
 }
