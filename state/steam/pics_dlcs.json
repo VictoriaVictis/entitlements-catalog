@@ -349435,6 +349435,54 @@
     "parent": 4842670,
     "name": "PC FISH - Winter Wonderland Pack"
   },
+  "5728770": {
+    "parent": 5695600,
+    "name": "Tiny Roofers: Golden Supporter Pack"
+  },
+  "5728780": {
+    "parent": 5695600,
+    "name": "Tiny Roofers: Sakura Street"
+  },
+  "5728800": {
+    "parent": 5695600,
+    "name": "Tiny Roofers: Hanok Village"
+  },
+  "5728820": {
+    "parent": 5695600,
+    "name": "Tiny Roofers: Canal Row"
+  },
+  "5728850": {
+    "parent": 5695600,
+    "name": "Tiny Roofers: Aegean Whitewash"
+  },
+  "5728870": {
+    "parent": 5695600,
+    "name": "Tiny Roofers: Alpine Chalets"
+  },
+  "5728890": {
+    "parent": 5695600,
+    "name": "Tiny Roofers: Fiesta Casas"
+  },
+  "5728920": {
+    "parent": 5695600,
+    "name": "Tiny Roofers: Falu Red Cabins"
+  },
+  "5728940": {
+    "parent": 5695600,
+    "name": "Tiny Roofers: Riad Courtyards"
+  },
+  "5728960": {
+    "parent": 5695600,
+    "name": "Tiny Roofers: Hutong Lanes"
+  },
+  "5728970": {
+    "parent": 5695600,
+    "name": "Tiny Roofers: English Cottages"
+  },
+  "5728990": {
+    "parent": 5695600,
+    "name": "Tiny Roofers: Tuscan Hills"
+  },
   "5731180": {
     "parent": 4740930,
     "name": "Legend of Defenders - Skin Pack I"
@@ -349446,6 +349494,10 @@
   "5733490": {
     "parent": 5016920,
     "name": "Hearthpiece - Dog Pictures"
+  },
+  "5733750": {
+    "parent": 5655000,
+    "name": "Lewd Manager : Summer Vacation Extra Cast"
   },
   "5733850": {
     "parent": 5733780,
@@ -349783,9 +349835,17 @@
     "parent": 4084710,
     "name": "Rayman Legends Retold - Deluxe Upgrade Pack - Ubisoft Activation"
   },
+  "5777680": {
+    "parent": 3438810,
+    "name": "프린세스 메이커: 예언의 아이들 - 후원자 패키지"
+  },
   "5777960": {
     "parent": 3706810,
     "name": "Electoral Carnage - FDR"
+  },
+  "5777990": {
+    "parent": 1520470,
+    "name": "【双十二限时折扣礼包】何若瑶-暗夜之魅·瑶"
   },
   "5778060": {
     "parent": 4885100,
@@ -349955,6 +350015,14 @@
     "parent": 1272080,
     "name": "PAYDAY 3: High-Tech Crimebond"
   },
+  "5785380": {
+    "parent": 236390,
+    "name": "War Thunder – MiG-29M2 Pack"
+  },
+  "5785390": {
+    "parent": 236390,
+    "name": "War Thunder – F-4F KWS LV WTD 61 Pack"
+  },
   "5786100": {
     "parent": 4321950,
     "name": "My Type of Goblin: A Climbing ASDFenture - Supporter Package"
@@ -350115,6 +350183,18 @@
     "parent": 4946070,
     "name": "Sudoku Girls: Hawaii Vacation - Leilani's Notebook"
   },
+  "5807710": {
+    "parent": 5782990,
+    "name": "Norse Code Femboy Futa Vikings Supporter Pack"
+  },
+  "5807720": {
+    "parent": 5782990,
+    "name": "Norse Code Femboy Futa Vikings Wallpaper Pack"
+  },
+  "5808910": {
+    "parent": 4164790,
+    "name": "Survival Log: Christmas at World's End"
+  },
   "5810270": {
     "parent": 4704420,
     "name": "runz - Supporter Pack"
@@ -350199,6 +350279,22 @@
     "parent": 4496300,
     "name": "SeizeControl - Plugins"
   },
+  "5828100": {
+    "parent": 4531670,
+    "name": "Cromania – Offensive Auto-Clicker"
+  },
+  "5828110": {
+    "parent": 4531670,
+    "name": "Cromania – Defensive Auto-Clicker"
+  },
+  "5828120": {
+    "parent": 4531670,
+    "name": "Cromania – Economic Auto-Clicker"
+  },
+  "5828130": {
+    "parent": 4531670,
+    "name": "Cromania – Gathering & Baking Auto-Clicker"
+  },
   "5828870": {
     "parent": 4132210,
     "name": "Zombie Hamsters - Christmas DLC"
@@ -350227,6 +350323,22 @@
     "parent": 104900,
     "name": "ORION: Prelude - Holiday Bundle"
   },
+  "5834290": {
+    "parent": 5589840,
+    "name": "Nick of Time: A Very Forgetful Christmas Developer Support Package"
+  },
+  "5834340": {
+    "parent": 5638870,
+    "name": "Tinsel Gang: Spruce It Up! - Supporter Pack"
+  },
+  "5837660": {
+    "parent": 3929970,
+    "name": "Cave Crave VR: Deadly Crawlspace"
+  },
+  "5837670": {
+    "parent": 3929970,
+    "name": "Cave Crave VR: Deep Harvest"
+  },
   "5838850": {
     "parent": 1466060,
     "name": "Tainted Grail: The Fall of Avalon - Tuathan Bonus Content"
@@ -350246,6 +350358,22 @@
   "5842260": {
     "parent": 2628800,
     "name": "Brooks in Wild West - New Year Festival"
+  },
+  "5842530": {
+    "parent": 438140,
+    "name": "Star Realms - Conquest"
+  },
+  "5842590": {
+    "parent": 438140,
+    "name": "Star Realms - Conquest Planets"
+  },
+  "5842600": {
+    "parent": 438140,
+    "name": "Star Realms - Conquest New Worlds"
+  },
+  "5850660": {
+    "parent": 2429640,
+    "name": "Throne and Liberty Character Boost"
   },
   "5854760": {
     "parent": 3833200,
