@@ -349667,6 +349667,10 @@
     "parent": 5466570,
     "name": "賴瑞的調酒研究室 - 手機版通行證"
   },
+  "5766330": {
+    "parent": 5573570,
+    "name": "Dungeon Tavern - Classic Chunky Pixel Characters"
+  },
   "5766450": {
     "parent": 5361370,
     "name": "The Theory of Humanity: Zombie DLC"
@@ -350191,6 +350195,10 @@
     "parent": 5782990,
     "name": "Norse Code Femboy Futa Vikings Wallpaper Pack"
   },
+  "5808040": {
+    "parent": 5044390,
+    "name": "BLOODMONEY: Requiem - Digital Artbook"
+  },
   "5808910": {
     "parent": 4164790,
     "name": "Survival Log: Christmas at World's End"
@@ -350203,13 +350211,61 @@
     "parent": 5259270,
     "name": "Agastache Rugosa - First Contact"
   },
+  "5814870": {
+    "parent": 1921200,
+    "name": "The Weight of the Heat on the Wick: Further Works Around Scheleirland"
+  },
   "5814960": {
     "parent": 2560840,
     "name": "Steel Aces - Soviet Launch Pack"
   },
+  "5815980": {
+    "parent": 5356510,
+    "name": "X-Dolls Squad - Map: The Mansion"
+  },
+  "5815990": {
+    "parent": 5356510,
+    "name": "X-Dolls Squad - Map: Whiteout Airbase"
+  },
+  "5816000": {
+    "parent": 5356510,
+    "name": "X-Dolls Squad - Map: The Veil"
+  },
+  "5816010": {
+    "parent": 5356510,
+    "name": "X-Dolls Squad - Map: Blackkeep"
+  },
+  "5816020": {
+    "parent": 5356510,
+    "name": "X-Dolls Squad - Map: Hell"
+  },
+  "5816030": {
+    "parent": 5356510,
+    "name": "X-Dolls Squad - Map: Dynasty Palace"
+  },
+  "5816040": {
+    "parent": 5356510,
+    "name": "X-Dolls Squad - Map: Dead World"
+  },
+  "5816050": {
+    "parent": 5356510,
+    "name": "X-Dolls Squad - Map: The Lost Temple"
+  },
+  "5816060": {
+    "parent": 5356510,
+    "name": "X-Dolls Squad - Map: Terminal 13"
+  },
+  "5816070": {
+    "parent": 5356510,
+    "name": "X-Dolls Squad - Map: The Warehouse"
+  },
   "5816680": {
     "parent": 4347770,
     "name": "Fiets-Together Supporter Pack"
+  },
+  "5816930": {
+    "parent": 2772940,
+    "name": "Amadeus Episode 1 Sheet Music Collection"
   },
   "5817040": {
     "parent": 2274120,
@@ -350238,6 +350294,22 @@
   "5820940": {
     "parent": 5632470,
     "name": "Cartridge Garden - CARDAKURI"
+  },
+  "5821040": {
+    "parent": 3911020,
+    "name": "Anime Art Generator – Manga AI Generator"
+  },
+  "5821050": {
+    "parent": 3911020,
+    "name": "Anime Art Generator – Retro Cel AI Generator"
+  },
+  "5821060": {
+    "parent": 3911020,
+    "name": "Anime Art Generator – Furry Character AI Generator"
+  },
+  "5821070": {
+    "parent": 3911020,
+    "name": "Anime Art Generator – Watercolor AI Generator"
   },
   "5821900": {
     "parent": 3333670,
@@ -350275,6 +350347,26 @@
     "parent": 5353370,
     "name": "Animal Hunters - Four Kings"
   },
+  "5826130": {
+    "parent": 5018740,
+    "name": "Clientele 2: A Sexy Deck Builder - Aloha Season"
+  },
+  "5826140": {
+    "parent": 5018740,
+    "name": "Clientele 2: A Sexy Deck Builder - Neon Nights"
+  },
+  "5826230": {
+    "parent": 4946070,
+    "name": "Sudoku Girls: Hawaii Vacation - Mika's Rulebook"
+  },
+  "5826240": {
+    "parent": 4946070,
+    "name": "Sudoku Girls: Hawaii Vacation - Nari's Archive"
+  },
+  "5827860": {
+    "parent": 5817280,
+    "name": "ProtectYourUnderwear - Solid Gold Dignity"
+  },
   "5828010": {
     "parent": 4496300,
     "name": "SeizeControl - Plugins"
@@ -350294,6 +350386,10 @@
   "5828130": {
     "parent": 4531670,
     "name": "Cromania – Gathering & Baking Auto-Clicker"
+  },
+  "5828530": {
+    "parent": 5825270,
+    "name": "Vacuum a Million Cubes - Full Universe"
   },
   "5828870": {
     "parent": 4132210,
@@ -350318,6 +350414,26 @@
   "5832250": {
     "parent": 4997370,
     "name": "CHESS2 - Supporter Pack 3"
+  },
+  "5832570": {
+    "parent": 5788350,
+    "name": "AURORA: Idle Ops - Vanguard Edition"
+  },
+  "5832580": {
+    "parent": 5788350,
+    "name": "AURORA: Idle Ops - High Command Edition"
+  },
+  "5832590": {
+    "parent": 5788350,
+    "name": "AURORA: Idle Ops - Stash Expansion I"
+  },
+  "5832600": {
+    "parent": 5788350,
+    "name": "AURORA: Idle Ops - Stash Expansion II"
+  },
+  "5832610": {
+    "parent": 5788350,
+    "name": "AURORA: Idle Ops - Stash Expansion III"
   },
   "5832960": {
     "parent": 104900,
@@ -350355,6 +350471,10 @@
     "parent": 5596460,
     "name": "The Old Circle: Ecos da Masmorra – Monkey King"
   },
+  "5840350": {
+    "parent": 5501850,
+    "name": "Monkey Lab"
+  },
   "5842260": {
     "parent": 2628800,
     "name": "Brooks in Wild West - New Year Festival"
@@ -350386,5 +350506,9 @@
   "5854780": {
     "parent": 3833200,
     "name": "Chest & Blade - Workshop Pack"
+  },
+  "5860890": {
+    "parent": 5545430,
+    "name": "Borderfall - Supporter Pack"
   }
 }
