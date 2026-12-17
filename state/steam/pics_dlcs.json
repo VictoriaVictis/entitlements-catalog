@@ -349495,6 +349495,10 @@
     "parent": 5016920,
     "name": "Hearthpiece - Dog Pictures"
   },
+  "5733690": {
+    "parent": 4937030,
+    "name": "Deskmon - Transfer Device Upgrade"
+  },
   "5733750": {
     "parent": 5655000,
     "name": "Lewd Manager : Summer Vacation Extra Cast"
@@ -349855,6 +349859,10 @@
     "parent": 4885100,
     "name": "KeyPet - Zhu Ge Liang"
   },
+  "5779140": {
+    "parent": 4645310,
+    "name": "LifeNook - Moments in Bloom"
+  },
   "5779150": {
     "parent": 5047340,
     "name": "Calcio 98 - Quarta Serie - Italia 1998/99"
@@ -349995,6 +350003,10 @@
     "parent": 5454740,
     "name": "RockThrow"
   },
+  "5782560": {
+    "parent": 5454740,
+    "name": "ZombieSpeak"
+  },
   "5783050": {
     "parent": 1285180,
     "name": "Maneuver Warfare - Mission Pack Peiper in the Ardennes"
@@ -350075,6 +350087,14 @@
     "parent": 4149910,
     "name": "Guildamation - Christmas Appearance"
   },
+  "5793300": {
+    "parent": 4572790,
+    "name": "スイカゲーム　ドット勇者旅"
+  },
+  "5793310": {
+    "parent": 4650440,
+    "name": "スイカゲーム ぷらねっと　ドット勇者旅"
+  },
   "5794130": {
     "parent": 5630870,
     "name": "Froggy Tidy Up - Cat Lover Supporter Pack"
@@ -350090,6 +350110,14 @@
   "5796390": {
     "parent": 5587300,
     "name": "Run and Fun - Christmas Pack"
+  },
+  "5796940": {
+    "parent": 3768760,
+    "name": "007 First Light - Crown of Aleph"
+  },
+  "5797950": {
+    "parent": 5352000,
+    "name": "Chaos Chess Definitive Edition - The Court of Blood"
   },
   "5798050": {
     "parent": 5071950,
@@ -350199,6 +350227,10 @@
     "parent": 5044390,
     "name": "BLOODMONEY: Requiem - Digital Artbook"
   },
+  "5808620": {
+    "parent": 4885100,
+    "name": "KeyPet - Niu Da Chuan"
+  },
   "5808910": {
     "parent": 4164790,
     "name": "Survival Log: Christmas at World's End"
@@ -350206,6 +350238,10 @@
   "5810270": {
     "parent": 4704420,
     "name": "runz - Supporter Pack"
+  },
+  "5813260": {
+    "parent": 5796000,
+    "name": "Warlock Arena Supporter Pack"
   },
   "5813370": {
     "parent": 5259270,
@@ -350279,6 +350315,10 @@
     "parent": 5567360,
     "name": "Summonforge: Battle Effects Pack"
   },
+  "5817840": {
+    "parent": 4542340,
+    "name": "Soul Monsters Card Game - Wrath of the Four Dragon Gods"
+  },
   "5819590": {
     "parent": 1014130,
     "name": "Jitsumi's Game Booster - Supporter Pack"
@@ -350286,6 +350326,10 @@
   "5819600": {
     "parent": 1014130,
     "name": "Jitsumi's Game Booster - Supporter+ Pack"
+  },
+  "5820290": {
+    "parent": 3424130,
+    "name": "Why Not Both? [NSFW Patch]"
   },
   "5820470": {
     "parent": 2761670,
@@ -350347,6 +350391,14 @@
     "parent": 5353370,
     "name": "Animal Hunters - Four Kings"
   },
+  "5824320": {
+    "parent": 3095960,
+    "name": "周易六爻占卜游戏-事业求财"
+  },
+  "5824810": {
+    "parent": 5208510,
+    "name": "Embersong: History Is Yours - Young Nations, Fallen Realms"
+  },
   "5826130": {
     "parent": 5018740,
     "name": "Clientele 2: A Sexy Deck Builder - Aloha Season"
@@ -350363,9 +350415,25 @@
     "parent": 4946070,
     "name": "Sudoku Girls: Hawaii Vacation - Nari's Archive"
   },
+  "5827060": {
+    "parent": 1647310,
+    "name": "Trench Lord: Eastern Front: DeveloperSupport 01"
+  },
+  "5827070": {
+    "parent": 1647310,
+    "name": "Trench Lord: Eastern Front: DeveloperSupport 02"
+  },
   "5827860": {
     "parent": 5817280,
     "name": "ProtectYourUnderwear - Solid Gold Dignity"
+  },
+  "5827920": {
+    "parent": 5817280,
+    "name": "ProtectYourUnderwear - The Oddball Night Shift"
+  },
+  "5827940": {
+    "parent": 5817280,
+    "name": "ProtectYourUnderwear - Briefly Unhinged"
   },
   "5828010": {
     "parent": 4496300,
@@ -350399,9 +350467,21 @@
     "parent": 4801600,
     "name": "Yuanrong - Art & Wallpaper Pack"
   },
+  "5829320": {
+    "parent": 4211860,
+    "name": "Mushroom Nook - Supporter Pack [More Chest Styles]"
+  },
+  "5830190": {
+    "parent": 5036480,
+    "name": "The Fox Exorcist wanted to be respected. - The Harang Observation Diary"
+  },
   "5830510": {
     "parent": 3254800,
     "name": "UnepicTale - Wallpapers"
+  },
+  "5830980": {
+    "parent": 5352000,
+    "name": "Chaos Chess Definitive Edition - Carnival of Madness"
   },
   "5832230": {
     "parent": 4997370,
@@ -350491,6 +350571,14 @@
     "parent": 438140,
     "name": "Star Realms - Conquest New Worlds"
   },
+  "5846500": {
+    "parent": 5578650,
+    "name": "Lumanto - Reaper Class"
+  },
+  "5848910": {
+    "parent": 3867170,
+    "name": "Sengoku Rance - Official Suzume Cosplay by Luna Amemiya"
+  },
   "5850660": {
     "parent": 2429640,
     "name": "Throne and Liberty Character Boost"
@@ -350507,8 +350595,24 @@
     "parent": 3833200,
     "name": "Chest & Blade - Workshop Pack"
   },
+  "5854860": {
+    "parent": 5296240,
+    "name": "Witches & Fairy Tails - Slime Party"
+  },
+  "5858500": {
+    "parent": 5353370,
+    "name": "Animal Hunters - Fairy Wings"
+  },
+  "5860400": {
+    "parent": 5457010,
+    "name": "777 HERO ~The One Who Defies Time~ Supporter Pack"
+  },
   "5860890": {
     "parent": 5545430,
     "name": "Borderfall - Supporter Pack"
+  },
+  "5868290": {
+    "parent": 5603860,
+    "name": "Recently Extinct: Before Midnight"
   }
 }
