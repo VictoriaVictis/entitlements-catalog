@@ -349723,6 +349723,18 @@
     "parent": 2216690,
     "name": "Turret Girl: The Drowned Choir"
   },
+  "5766750": {
+    "parent": 2216690,
+    "name": "Turret Girl: Rust Carnival"
+  },
+  "5766760": {
+    "parent": 2216690,
+    "name": "Turret Girl: Glass Orchard"
+  },
+  "5766770": {
+    "parent": 2216690,
+    "name": "Turret Girl: Night Train to Ashveil"
+  },
   "5766980": {
     "parent": 5493880,
     "name": "Home Sweet Bunker: Bunker Tycoon - Supporter Pack"
@@ -349731,9 +349743,17 @@
     "parent": 4955970,
     "name": "Epoch Vault: Archive No. 02 — Titanic"
   },
+  "5767620": {
+    "parent": 2216690,
+    "name": "Turret Girl: Heart of the Rift"
+  },
   "5767760": {
     "parent": 5141170,
     "name": "Screen Nook Supporter Pack"
+  },
+  "5768730": {
+    "parent": 5766390,
+    "name": "Cozy Cat Gomoku – Supporter Pack"
   },
   "5768850": {
     "parent": 5044240,
@@ -349783,6 +349803,10 @@
     "parent": 2893580,
     "name": "AI-VJ - Anime DJ Visuals"
   },
+  "5772360": {
+    "parent": 2893580,
+    "name": "AI-VJ - Fractals 2 Visuals"
+  },
   "5772570": {
     "parent": 3645100,
     "name": "Grenouilles 4D: A Frog's Kiss"
@@ -349814,6 +349838,10 @@
   "5773870": {
     "parent": 5238090,
     "name": "NAQOO: BOLTFIRE\t- MERCENARIES"
+  },
+  "5774150": {
+    "parent": 5073430,
+    "name": "Worm Capitalist - Supporter Pack"
   },
   "5774690": {
     "parent": 5453960,
@@ -349915,6 +349943,10 @@
     "parent": 3438810,
     "name": "프린세스 메이커: 예언의 아이들 - 후원자 패키지"
   },
+  "5777740": {
+    "parent": 3549020,
+    "name": "Caribbean Legend: Age of Pirates - Gentlemen of Fortune"
+  },
   "5777960": {
     "parent": 3706810,
     "name": "Electoral Carnage - FDR"
@@ -349958,6 +349990,10 @@
   "5779810": {
     "parent": 3315060,
     "name": "Ledgerbound - Jazz’s Super Awesome Bonus Paperwork Edition"
+  },
+  "5780480": {
+    "parent": 1225200,
+    "name": "NAIRI: Rising Tide – Digital Artbook"
   },
   "5780520": {
     "parent": 5576420,
@@ -350127,6 +350163,10 @@
     "parent": 236390,
     "name": "War Thunder – F-4F KWS LV WTD 61 Pack"
   },
+  "5785520": {
+    "parent": 3850550,
+    "name": "Isekai: Waifu Overlord - New Year DLC"
+  },
   "5786100": {
     "parent": 4321950,
     "name": "My Type of Goblin: A Climbing ASDFenture - Supporter Package"
@@ -350154,6 +350194,18 @@
   "5790800": {
     "parent": 3905450,
     "name": "WheelMates - The Attic Trials"
+  },
+  "5791110": {
+    "parent": 1196750,
+    "name": "Hentai Match Fantasy Stories - Artwork 4 - NSFW"
+  },
+  "5791120": {
+    "parent": 1196750,
+    "name": "Hentai Match Fantasy Stories - Heroines Artbook"
+  },
+  "5791130": {
+    "parent": 1196750,
+    "name": "Hentai Match Fantasy Stories - Flame Mages"
   },
   "5791730": {
     "parent": 5074880,
@@ -350190,6 +350242,14 @@
   "5794130": {
     "parent": 5630870,
     "name": "Froggy Tidy Up - Cat Lover Supporter Pack"
+  },
+  "5795980": {
+    "parent": 1196750,
+    "name": "Hentai Match Fantasy Stories - Wallpapers"
+  },
+  "5796050": {
+    "parent": 1196750,
+    "name": "Hentai Match Fantasy Stories - Wild Warriors"
   },
   "5796190": {
     "parent": 5196090,
@@ -350303,9 +350363,17 @@
     "parent": 5766000,
     "name": "Gooooolf! - “黄金球”皮肤"
   },
+  "5806120": {
+    "parent": 5766000,
+    "name": "Gooooolf! - 关卡编辑器"
+  },
   "5806360": {
     "parent": 1807080,
     "name": "Ghost Exile - Supporter Pack"
+  },
+  "5806450": {
+    "parent": 4685090,
+    "name": "Hold'em Fold'em Poker - VIP Supporters Pack"
   },
   "5806580": {
     "parent": 2273500,
@@ -350338,6 +350406,10 @@
   "5808910": {
     "parent": 4164790,
     "name": "Survival Log: Christmas at World's End"
+  },
+  "5809260": {
+    "parent": 4281680,
+    "name": "Cambell's Oddity Box - Swordstress"
   },
   "5810270": {
     "parent": 4704420,
@@ -350403,6 +350475,10 @@
     "parent": 5356510,
     "name": "X-Dolls Squad - Map: The Warehouse"
   },
+  "5816500": {
+    "parent": 5558940,
+    "name": "Blood Rails — Supporter Pack"
+  },
   "5816680": {
     "parent": 4347770,
     "name": "Fiets-Together Supporter Pack"
@@ -350414,6 +350490,14 @@
   "5817040": {
     "parent": 2274120,
     "name": "NSFW Solitaire - Bondage Video"
+  },
+  "5817140": {
+    "parent": 4281680,
+    "name": "Cambell's Oddity Box - Lala in Cloudland"
+  },
+  "5817150": {
+    "parent": 4281680,
+    "name": "Cambell's Oddity Box - Out Of Data"
   },
   "5817170": {
     "parent": 5567360,
@@ -350510,6 +350594,18 @@
   "5824810": {
     "parent": 5208510,
     "name": "Embersong: History Is Yours - Young Nations, Fallen Realms"
+  },
+  "5825200": {
+    "parent": 4281680,
+    "name": "Cambell's Oddity Box - Digestion"
+  },
+  "5825230": {
+    "parent": 4281680,
+    "name": "Cambell's Oddity Box - Buddy And God"
+  },
+  "5825240": {
+    "parent": 4281680,
+    "name": "Cambell's Oddity Box - Teebo Town"
   },
   "5826130": {
     "parent": 5018740,
@@ -350659,6 +350755,18 @@
     "parent": 5638870,
     "name": "Tinsel Gang: Spruce It Up! - Supporter Pack"
   },
+  "5834520": {
+    "parent": 1425000,
+    "name": "EndlessAlice: Lea Day Dress"
+  },
+  "5834530": {
+    "parent": 1425000,
+    "name": "EndlessAlice: Mia Day Dress"
+  },
+  "5834540": {
+    "parent": 1425000,
+    "name": "EndlessAlice: Shimiao One Piece"
+  },
   "5834750": {
     "parent": 4398440,
     "name": "Void Vow: Scales of Zero"
@@ -350674,6 +350782,10 @@
   "5835660": {
     "parent": 1333350,
     "name": "Angel Legion-DLC Sexy Beach B"
+  },
+  "5836690": {
+    "parent": 1425000,
+    "name": "EndlessAlice: Koraku Casual"
   },
   "5837020": {
     "parent": 5465230,
@@ -350763,6 +350875,10 @@
     "parent": 5588000,
     "name": "AFK Throne - Royal Trade License"
   },
+  "5843020": {
+    "parent": 5507290,
+    "name": "Oceans Empire: Twilight of Sail - Beyond the Blockade"
+  },
   "5843620": {
     "parent": 4599500,
     "name": "Dotty Bead: Wonders of the Star Voyage"
@@ -350807,6 +350923,10 @@
     "parent": 5284970,
     "name": "Spirits: Wake Up! - Hunter Costume Pack"
   },
+  "5850940": {
+    "parent": 3602290,
+    "name": "FEMBOY FUTA HOUSE - Comics Vol.4 \"Stuffed Stocking\""
+  },
   "5851180": {
     "parent": 4599500,
     "name": "Dotty Bead: Painted Portraits"
@@ -350847,6 +350967,10 @@
     "parent": 4321430,
     "name": "GamingPulsePRO — Local AI: Pro"
   },
+  "5853950": {
+    "parent": 5616470,
+    "name": "Camping Tycoon Simulator - Campsite Champions"
+  },
   "5854470": {
     "parent": 5047340,
     "name": "Calcio 98 – Turkish League 1998/99"
@@ -350866,6 +350990,10 @@
   "5854860": {
     "parent": 5296240,
     "name": "Witches & Fairy Tails - Slime Party"
+  },
+  "5855010": {
+    "parent": 4990460,
+    "name": "Bible Quiz Trivia - Nativity Story Pack"
   },
   "5855210": {
     "parent": 4954960,
@@ -350911,6 +351039,10 @@
     "parent": 4954960,
     "name": "Train Trek - Cosmetic Liveries & Pioneer Suits"
   },
+  "5855400": {
+    "parent": 3878820,
+    "name": "Quizy Peasy – Christmas Quiz Pack"
+  },
   "5855800": {
     "parent": 3355240,
     "name": "Teach Kids Games: Play Together"
@@ -350946,6 +351078,42 @@
   "5859380": {
     "parent": 5065720,
     "name": "Server-Admin Simulator - Supporter Pack"
+  },
+  "5859730": {
+    "parent": 5131390,
+    "name": "Beat-Sensei - Bamboo Forest Pack"
+  },
+  "5859740": {
+    "parent": 5131390,
+    "name": "Beat-Sensei - Legendary Hits Pack"
+  },
+  "5859750": {
+    "parent": 5131390,
+    "name": "Beat-Sensei - Rainbow Pack"
+  },
+  "5859760": {
+    "parent": 5131390,
+    "name": "Beat-Sensei - Japan Pack"
+  },
+  "5859770": {
+    "parent": 5131390,
+    "name": "Beat-Sensei - China Pack"
+  },
+  "5859780": {
+    "parent": 5131390,
+    "name": "Beat-Sensei - HipHop Pack"
+  },
+  "5859790": {
+    "parent": 5131390,
+    "name": "Beat-Sensei - Epic & Psy Pack"
+  },
+  "5859810": {
+    "parent": 5131390,
+    "name": "Beat-Sensei - Dark & Future Pack"
+  },
+  "5859820": {
+    "parent": 5131390,
+    "name": "Beat-Sensei - Supporter Pack"
   },
   "5860400": {
     "parent": 5457010,
@@ -351007,6 +351175,26 @@
     "parent": 5603860,
     "name": "Recently Extinct: Before Midnight"
   },
+  "5868390": {
+    "parent": 5841670,
+    "name": "Femboy Futa Snowed In Supporter Pack"
+  },
+  "5868400": {
+    "parent": 5841670,
+    "name": "Femboy Futa Snowed In Wallpaper Pack"
+  },
+  "5868880": {
+    "parent": 4371210,
+    "name": "Hentai Sin — Crimson Masquerade"
+  },
+  "5868890": {
+    "parent": 4458630,
+    "name": "Hentai Dynasty — Winter Palace Secrets"
+  },
+  "5868900": {
+    "parent": 4458630,
+    "name": "Hentai Dynasty — Lunar Lantern Festival"
+  },
   "5869410": {
     "parent": 688200,
     "name": "Cassandra's Fabulous Foray - Official Artbook & Guide"
@@ -351015,12 +351203,48 @@
     "parent": 3498670,
     "name": "Drink the Ocean - Supporter Pack"
   },
+  "5872310": {
+    "parent": 5356040,
+    "name": "BarQuest: Idle Heroes - Depot Pack"
+  },
+  "5872320": {
+    "parent": 5356040,
+    "name": "BarQuest: Idle Heroes - Heroes Pack"
+  },
+  "5872330": {
+    "parent": 5356040,
+    "name": "BarQuest: Idle Heroes - Pets Pack"
+  },
   "5872460": {
     "parent": 5774740,
     "name": "DiceTop - Christmas Dice Set"
   },
+  "5873990": {
+    "parent": 2084450,
+    "name": "Direct Contact: Chapter One — Cold Breach"
+  },
   "5874090": {
     "parent": 3759390,
     "name": "WaifuQuest - Holiday Supporter Pack"
+  },
+  "5874790": {
+    "parent": 2084450,
+    "name": "Direct Contact: Chapter Two — Operation Dark Horse"
+  },
+  "5876690": {
+    "parent": 5016220,
+    "name": "Pixel Airport Tycoon 3D - Aircraft Pack 3"
+  },
+  "5878930": {
+    "parent": 2801310,
+    "name": "Eight Legs, Seven Nights - Soundtrack, Novella and Art"
+  },
+  "5879260": {
+    "parent": 5054210,
+    "name": "The Adventurer's Guild Idler - Supporter Pack"
+  },
+  "5882900": {
+    "parent": 4281680,
+    "name": "Cambell's Oddity Box - Prismfall"
   }
 }
