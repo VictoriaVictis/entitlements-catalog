@@ -349431,6 +349431,10 @@
     "parent": 3391190,
     "name": "OREBLAZE: Support the Dev"
   },
+  "5725330": {
+    "parent": 1148490,
+    "name": "Second Front: Regio Esercito"
+  },
   "5728420": {
     "parent": 4842670,
     "name": "PC FISH - Winter Wonderland Pack"
@@ -349615,6 +349619,10 @@
     "parent": 1782120,
     "name": "ZERO Sievert - The Underdogs DLC"
   },
+  "5745520": {
+    "parent": 2310700,
+    "name": "Shadow Corridor 2 DLC - カルタ＆アバターパック"
+  },
   "5745620": {
     "parent": 3075390,
     "name": "CZO: Ultimate Edition"
@@ -349779,6 +349787,10 @@
     "parent": 3645100,
     "name": "Grenouilles 4D: A Frog's Kiss"
   },
+  "5772710": {
+    "parent": 5650360,
+    "name": "101 Cats: Merry Christmas - EXTRA LEVEL"
+  },
   "5773600": {
     "parent": 4371210,
     "name": "Hentai Sin — Hellfire Confessions"
@@ -349859,6 +349871,18 @@
     "parent": 4134440,
     "name": "FlashBoss - Persian Pareto 2"
   },
+  "5777160": {
+    "parent": 5777150,
+    "name": "Pewpkins Plus"
+  },
+  "5777170": {
+    "parent": 5777150,
+    "name": "Pewpkins - Halloween Pack"
+  },
+  "5777180": {
+    "parent": 5777150,
+    "name": "Pewpkins - Christmas Pack"
+  },
   "5777330": {
     "parent": 669330,
     "name": "Mechabellum: Dieselpunk - Vulcan Elite Battle Contract"
@@ -349878,6 +349902,10 @@
   "5777540": {
     "parent": 4875060,
     "name": "Rich List: The Order Supporter Pack"
+  },
+  "5777640": {
+    "parent": 2111630,
+    "name": "JR EAST Train Simulator:Itō Line(Atami to Itō)・Agatsuma Line(Takasaki to Ōmae)・E257 series"
   },
   "5777650": {
     "parent": 4084710,
@@ -349902,6 +349930,10 @@
   "5778100": {
     "parent": 4873800,
     "name": "Mosaique Neko Waifus 6 Clips"
+  },
+  "5779080": {
+    "parent": 4243990,
+    "name": "Path of Idle: Old Gods Rising - Christmas Transmog"
   },
   "5779140": {
     "parent": 4645310,
@@ -350071,6 +350103,10 @@
     "parent": 5207140,
     "name": "Seoul, The Night - Polish Office Forms"
   },
+  "5784140": {
+    "parent": 5352660,
+    "name": "Arrange & Restore – Lava and Ice Companions"
+  },
   "5784590": {
     "parent": 4198430,
     "name": "The Last Camp : Dawn - Future Weapon Bag"
@@ -350166,6 +350202,10 @@
   "5796390": {
     "parent": 5587300,
     "name": "Run and Fun - Christmas Pack"
+  },
+  "5796870": {
+    "parent": 2717010,
+    "name": "KALPA: Cosmic Symphony -WACCA Reverse Pack"
   },
   "5796940": {
     "parent": 3768760,
@@ -350387,6 +350427,10 @@
     "parent": 4542340,
     "name": "Soul Monsters Card Game - Wrath of the Four Dragon Gods"
   },
+  "5817920": {
+    "parent": 5817740,
+    "name": "Commission Island委托岛 - 史莱姆伙伴包"
+  },
   "5819590": {
     "parent": 1014130,
     "name": "Jitsumi's Game Booster - Supporter Pack"
@@ -350483,6 +350527,10 @@
     "parent": 4946070,
     "name": "Sudoku Girls: Hawaii Vacation - Nari's Archive"
   },
+  "5826860": {
+    "parent": 3200290,
+    "name": "Sister Ray Extended Cut"
+  },
   "5827060": {
     "parent": 1647310,
     "name": "Trench Lord: Eastern Front: DeveloperSupport 01"
@@ -350551,6 +350599,10 @@
     "parent": 5352000,
     "name": "Chaos Chess Definitive Edition - Carnival of Madness"
   },
+  "5831230": {
+    "parent": 5173540,
+    "name": "热血挂机-高清画质版扩展包"
+  },
   "5831930": {
     "parent": 223750,
     "name": "DCS: F/A-18C Polar Vortex Campaign by Sandman Simulations"
@@ -350611,6 +350663,18 @@
     "parent": 4398440,
     "name": "Void Vow: Scales of Zero"
   },
+  "5834800": {
+    "parent": 5093980,
+    "name": "I Love Dog - Supporter Pack (Pug)"
+  },
+  "5834810": {
+    "parent": 5093980,
+    "name": "I Love Dog - Supporter Pack (Terrier)"
+  },
+  "5835660": {
+    "parent": 1333350,
+    "name": "Angel Legion-DLC Sexy Beach B"
+  },
   "5837020": {
     "parent": 5465230,
     "name": "Townlet - Ancient Theme"
@@ -350651,6 +350715,10 @@
     "parent": 5501850,
     "name": "Monkey Lab"
   },
+  "5840520": {
+    "parent": 5314260,
+    "name": "Freakopoly - Beg for It Pack"
+  },
   "5840930": {
     "parent": 5386810,
     "name": "Evidence Vault: Supporter Pack"
@@ -350671,6 +350739,18 @@
     "parent": 438140,
     "name": "Star Realms - Conquest"
   },
+  "5842560": {
+    "parent": 5841980,
+    "name": "Command Sector: Korea"
+  },
+  "5842570": {
+    "parent": 5841980,
+    "name": "Command Sector: Shamal, Gulf War 1991"
+  },
+  "5842580": {
+    "parent": 5841980,
+    "name": "Command Sector: The Vietnam War"
+  },
   "5842590": {
     "parent": 438140,
     "name": "Star Realms - Conquest Planets"
@@ -350682,6 +350762,10 @@
   "5842940": {
     "parent": 5588000,
     "name": "AFK Throne - Royal Trade License"
+  },
+  "5843620": {
+    "parent": 4599500,
+    "name": "Dotty Bead: Wonders of the Star Voyage"
   },
   "5843640": {
     "parent": 5843300,
@@ -350699,13 +350783,73 @@
     "parent": 5578650,
     "name": "Lumanto - Reaper Class"
   },
+  "5847040": {
+    "parent": 5700250,
+    "name": "Kage Slash - Supporter Pack"
+  },
+  "5847190": {
+    "parent": 5180170,
+    "name": "Chatt0 - After Hours"
+  },
   "5848910": {
     "parent": 3867170,
     "name": "Sengoku Rance - Official Suzume Cosplay by Luna Amemiya"
   },
+  "5849860": {
+    "parent": 5430320,
+    "name": "Longbows & Potatoes - Spudjökull"
+  },
   "5850660": {
     "parent": 2429640,
     "name": "Throne and Liberty Character Boost"
+  },
+  "5850930": {
+    "parent": 5284970,
+    "name": "Spirits: Wake Up! - Hunter Costume Pack"
+  },
+  "5851180": {
+    "parent": 4599500,
+    "name": "Dotty Bead: Painted Portraits"
+  },
+  "5851290": {
+    "parent": 5531640,
+    "name": "Push Their Buttons - Island Adventure"
+  },
+  "5851990": {
+    "parent": 4841780,
+    "name": "LIVORA - Home by Design"
+  },
+  "5852000": {
+    "parent": 4841780,
+    "name": "LIVORA - The Boardroom"
+  },
+  "5852020": {
+    "parent": 4841780,
+    "name": "LIVORA - Independent Studio"
+  },
+  "5852030": {
+    "parent": 4841780,
+    "name": "LIVORA - Club Chair"
+  },
+  "5852040": {
+    "parent": 4841780,
+    "name": "LIVORA - New Shores"
+  },
+  "5853350": {
+    "parent": 4321430,
+    "name": "GamingPulsePRO — Local AI: Lite"
+  },
+  "5853360": {
+    "parent": 4321430,
+    "name": "GamingPulsePRO — Local AI: Standard"
+  },
+  "5853380": {
+    "parent": 4321430,
+    "name": "GamingPulsePRO — Local AI: Pro"
+  },
+  "5854470": {
+    "parent": 5047340,
+    "name": "Calcio 98 – Turkish League 1998/99"
   },
   "5854760": {
     "parent": 3833200,
@@ -350723,6 +350867,54 @@
     "parent": 5296240,
     "name": "Witches & Fairy Tails - Slime Party"
   },
+  "5855210": {
+    "parent": 4954960,
+    "name": "Train Trek - Depot Workshop"
+  },
+  "5855220": {
+    "parent": 4954960,
+    "name": "Train Trek - Heavy Ordnance Turret Pack"
+  },
+  "5855230": {
+    "parent": 4954960,
+    "name": "Train Trek - Precision Rail & Kinetic Turret Pack"
+  },
+  "5855240": {
+    "parent": 4954960,
+    "name": "Train Trek - Elemental Throwers Turret Pack"
+  },
+  "5855250": {
+    "parent": 4954960,
+    "name": "Train Trek - Exotic Tech & Utility Turret Pack"
+  },
+  "5855260": {
+    "parent": 4954960,
+    "name": "Train Trek - Escalation I (Tiers 4-5)"
+  },
+  "5855270": {
+    "parent": 4954960,
+    "name": "Train Trek - Escalation II: Dreadnoughts (Tiers 6-7)"
+  },
+  "5855280": {
+    "parent": 4954960,
+    "name": "Train Trek - Escalation III: Leviathans (Tiers 8-9)"
+  },
+  "5855290": {
+    "parent": 4954960,
+    "name": "Train Trek - Multiplayer"
+  },
+  "5855310": {
+    "parent": 4954960,
+    "name": "Train Trek - Pioneers Roster Pack"
+  },
+  "5855320": {
+    "parent": 4954960,
+    "name": "Train Trek - Cosmetic Liveries & Pioneer Suits"
+  },
+  "5855800": {
+    "parent": 3355240,
+    "name": "Teach Kids Games: Play Together"
+  },
   "5855880": {
     "parent": 5565060,
     "name": "SUPER FIGHTERS -LEGENDS- | Alex - Jolly Demon (EPIC)"
@@ -350731,9 +350923,29 @@
     "parent": 5565060,
     "name": "SUPER FIGHTERS -LEGENDS- | Mirra - The Perfect Gift (EPIC)"
   },
+  "5857530": {
+    "parent": 5587570,
+    "name": "New Devouring Heaven & Earth: Three Kingdoms Tales - Kongming's Tale"
+  },
   "5858500": {
     "parent": 5353370,
     "name": "Animal Hunters - Fairy Wings"
+  },
+  "5858610": {
+    "parent": 4954960,
+    "name": "Train Trek - VR Mode"
+  },
+  "5858680": {
+    "parent": 5065720,
+    "name": "Server-Admin Simulator - AI Boom"
+  },
+  "5859370": {
+    "parent": 5065720,
+    "name": "Server-Admin Simulator - Hyperscale"
+  },
+  "5859380": {
+    "parent": 5065720,
+    "name": "Server-Admin Simulator - Supporter Pack"
   },
   "5860400": {
     "parent": 5457010,
@@ -350747,8 +350959,68 @@
     "parent": 5375340,
     "name": "YUU VS. ALL! - Artbook"
   },
+  "5861470": {
+    "parent": 5065720,
+    "name": "Server-Admin Simulator - Red Team"
+  },
+  "5861580": {
+    "parent": 5666750,
+    "name": "Pilgrim of the Abyss - Starter Pack (450 Pet Summon Tickets)"
+  },
+  "5861590": {
+    "parent": 5666750,
+    "name": "Pilgrim of the Abyss - 1,575 Pet Summon Tickets"
+  },
+  "5861600": {
+    "parent": 5666750,
+    "name": "Pilgrim of the Abyss - 3,600 Pet Summon Tickets"
+  },
+  "5861610": {
+    "parent": 4676360,
+    "name": "Makehuman2- Frosty Patron Pack"
+  },
+  "5861970": {
+    "parent": 5065720,
+    "name": "Server-Admin Simulator - Northern Lights II"
+  },
+  "5861980": {
+    "parent": 5065720,
+    "name": "Server-Admin Simulator - Dotcom 1998"
+  },
+  "5862350": {
+    "parent": 4218210,
+    "name": "Goat's Odyssey Artbook"
+  },
+  "5862940": {
+    "parent": 4914650,
+    "name": "Crownfront - Scenario Pack"
+  },
+  "5863230": {
+    "parent": 5420820,
+    "name": "Manga Shop: Tidy Up! - Naughty Collection"
+  },
+  "5866470": {
+    "parent": 5629950,
+    "name": "The Endgame is ME - Remastered"
+  },
   "5868290": {
     "parent": 5603860,
     "name": "Recently Extinct: Before Midnight"
+  },
+  "5869410": {
+    "parent": 688200,
+    "name": "Cassandra's Fabulous Foray - Official Artbook & Guide"
+  },
+  "5870080": {
+    "parent": 3498670,
+    "name": "Drink the Ocean - Supporter Pack"
+  },
+  "5872460": {
+    "parent": 5774740,
+    "name": "DiceTop - Christmas Dice Set"
+  },
+  "5874090": {
+    "parent": 3759390,
+    "name": "WaifuQuest - Holiday Supporter Pack"
   }
 }
