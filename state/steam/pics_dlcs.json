@@ -349707,6 +349707,10 @@
     "parent": 5466570,
     "name": "賴瑞的調酒研究室 - 手機版通行證"
   },
+  "5765890": {
+    "parent": 5538620,
+    "name": "Pigeon Agents - Supporter Pack"
+  },
   "5766330": {
     "parent": 5573570,
     "name": "Dungeon Tavern - Classic Chunky Pixel Characters"
@@ -350734,6 +350738,10 @@
   "5832250": {
     "parent": 4997370,
     "name": "CHESS2 - Supporter Pack 3"
+  },
+  "5832470": {
+    "parent": 1428420,
+    "name": "Nucleares - AO Preventive Maintenance"
   },
   "5832570": {
     "parent": 5788350,
