@@ -350299,6 +350299,14 @@
     "parent": 674140,
     "name": "Bugsnax - 4K Texture Pack"
   },
+  "5799150": {
+    "parent": 5580360,
+    "name": "TaskBaron - Royal Court"
+  },
+  "5799160": {
+    "parent": 5580360,
+    "name": "TaskBaron - Christmas"
+  },
   "5799390": {
     "parent": 5799360,
     "name": "Slagmarken: Hidden Ranks - Full Game"
@@ -351067,6 +351075,10 @@
     "parent": 5565060,
     "name": "SUPER FIGHTERS -LEGENDS- | Mirra - The Perfect Gift (EPIC)"
   },
+  "5857210": {
+    "parent": 5764930,
+    "name": "Japanese Law Trolley Problem – Civil Cases"
+  },
   "5857530": {
     "parent": 5587570,
     "name": "New Devouring Heaven & Earth: Three Kingdoms Tales - Kongming's Tale"
@@ -351223,6 +351235,10 @@
     "parent": 3498670,
     "name": "Drink the Ocean - Supporter Pack"
   },
+  "5871500": {
+    "parent": 4304620,
+    "name": "OVR Overlay Translator - AI Companion"
+  },
   "5872310": {
     "parent": 5356040,
     "name": "BarQuest: Idle Heroes - Depot Pack"
@@ -351279,6 +351295,10 @@
     "parent": 5836460,
     "name": "龙虎快打 - 雷绫"
   },
+  "5884560": {
+    "parent": 4781800,
+    "name": "Zoocatchers :- Player Voices"
+  },
   "5884910": {
     "parent": 5584050,
     "name": "AI Mogul - Stock Market"
@@ -351286,5 +351306,9 @@
   "5885060": {
     "parent": 4899690,
     "name": "Dead Acres - Beach Squad Skin Pack"
+  },
+  "5887670": {
+    "parent": 4968700,
+    "name": "Hoop Dynasty: Rise of a Legend – Wallpaper Collection Vol. 1"
   }
 }
