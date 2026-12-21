@@ -350535,6 +350535,10 @@
     "parent": 5817740,
     "name": "Commission Island委托岛 - 史莱姆伙伴包"
   },
+  "5818610": {
+    "parent": 5066090,
+    "name": "Piece and Quiet: A New Year's Tale"
+  },
   "5819590": {
     "parent": 1014130,
     "name": "Jitsumi's Game Booster - Supporter Pack"
@@ -350807,6 +350811,10 @@
     "parent": 5093980,
     "name": "I Love Dog - Supporter Pack (Terrier)"
   },
+  "5835650": {
+    "parent": 1333350,
+    "name": "Angel Legion-DLC Sexy Beach A"
+  },
   "5835660": {
     "parent": 1333350,
     "name": "Angel Legion-DLC Sexy Beach B"
@@ -350915,6 +350923,10 @@
     "parent": 5843300,
     "name": "Spellbuddies Premium"
   },
+  "5844130": {
+    "parent": 5691900,
+    "name": "Fortune Cat - Fortune Festival"
+  },
   "5844230": {
     "parent": 5660860,
     "name": "Chess Champs - Supporter Pack"
@@ -350982,6 +350994,42 @@
   "5852040": {
     "parent": 4841780,
     "name": "LIVORA - New Shores"
+  },
+  "5852050": {
+    "parent": 5263070,
+    "name": "Dice & Battle - Pirate Expansion"
+  },
+  "5852060": {
+    "parent": 5263070,
+    "name": "Dice & Battle - Rebel Expansion"
+  },
+  "5852070": {
+    "parent": 5263070,
+    "name": "Dice & Battle - Cursed Expansion"
+  },
+  "5852080": {
+    "parent": 5263070,
+    "name": "Dice & Battle - Hollow Expansion"
+  },
+  "5852090": {
+    "parent": 5263070,
+    "name": "Dice & Battle - Beast Master Expansion"
+  },
+  "5852100": {
+    "parent": 5263070,
+    "name": "Dice & Battle - Mercenary Expansion"
+  },
+  "5852110": {
+    "parent": 5263070,
+    "name": "Dice & Battle - Mage Expansion"
+  },
+  "5852120": {
+    "parent": 5263070,
+    "name": "Dice & Battle - Naturalist Expansion"
+  },
+  "5852130": {
+    "parent": 5263070,
+    "name": "Dice & Battle - Night Watch Expansion"
   },
   "5853350": {
     "parent": 4321430,
@@ -351263,6 +351311,10 @@
     "parent": 5774740,
     "name": "DiceTop - Christmas Dice Set"
   },
+  "5873060": {
+    "parent": 5136710,
+    "name": "Goblin Smasher Supporter Pack"
+  },
   "5873990": {
     "parent": 2084450,
     "name": "Direct Contact: Chapter One — Cold Breach"
@@ -351274,6 +351326,14 @@
   "5874790": {
     "parent": 2084450,
     "name": "Direct Contact: Chapter Two — Operation Dark Horse"
+  },
+  "5875110": {
+    "parent": 4595540,
+    "name": "Touhou Erosion - Marisa's Story"
+  },
+  "5875630": {
+    "parent": 5029630,
+    "name": "All Peaceful at the Adventurer`s Guild Today. - Growth Item DLC"
   },
   "5876690": {
     "parent": 5016220,
