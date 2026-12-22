@@ -350327,6 +350327,10 @@
     "parent": 5580360,
     "name": "TaskBaron - Christmas"
   },
+  "5799230": {
+    "parent": 2761770,
+    "name": "Untitled Supporter Edition Upgrade"
+  },
   "5799390": {
     "parent": 5799360,
     "name": "Slagmarken: Hidden Ranks - Full Game"
@@ -350543,6 +350547,26 @@
     "parent": 5567360,
     "name": "Summonforge: Battle Effects Pack"
   },
+  "5817190": {
+    "parent": 5715470,
+    "name": "Kikna – Supporter Pack"
+  },
+  "5817200": {
+    "parent": 5715470,
+    "name": "Kikna – Midnight Card Back"
+  },
+  "5817210": {
+    "parent": 5715470,
+    "name": "Kikna – Emerald Card Back"
+  },
+  "5817220": {
+    "parent": 5715470,
+    "name": "Kikna – Ember Card Back"
+  },
+  "5817230": {
+    "parent": 5715470,
+    "name": "Kikna – Frost Card Back"
+  },
   "5817840": {
     "parent": 4542340,
     "name": "Soul Monsters Card Game - Wrath of the Four Dragon Gods"
@@ -350734,6 +350758,14 @@
   "5830510": {
     "parent": 3254800,
     "name": "UnepicTale - Wallpapers"
+  },
+  "5830690": {
+    "parent": 5154360,
+    "name": "Pawnage - The Bog Brood"
+  },
+  "5830700": {
+    "parent": 5154360,
+    "name": "Pawnage - The Undead Legion"
   },
   "5830980": {
     "parent": 5352000,
@@ -350939,9 +350971,17 @@
     "parent": 4599500,
     "name": "Dotty Bead: Wonders of the Star Voyage"
   },
+  "5843630": {
+    "parent": 5568730,
+    "name": "Desktop Fantasy Packs: Idle Auto Battler - Battle Pets Expansion"
+  },
   "5843640": {
     "parent": 5843300,
     "name": "Spellbuddies Premium"
+  },
+  "5843730": {
+    "parent": 2947280,
+    "name": "Solateria Digital Artbook"
   },
   "5844130": {
     "parent": 5691900,
@@ -350954,6 +350994,10 @@
   "5844720": {
     "parent": 1857660,
     "name": "Exes Assault!! - Extras"
+  },
+  "5845370": {
+    "parent": 3889960,
+    "name": "Warface - New Year lights"
   },
   "5846500": {
     "parent": 5578650,
@@ -350978,6 +351022,10 @@
   "5850660": {
     "parent": 2429640,
     "name": "Throne and Liberty Character Boost"
+  },
+  "5850740": {
+    "parent": 2313240,
+    "name": "Travellin Cats in Italy - Wonders of Rome"
   },
   "5850930": {
     "parent": 5284970,
@@ -351267,9 +351315,17 @@
     "parent": 4914650,
     "name": "Crownfront - Scenario Pack"
   },
+  "5862980": {
+    "parent": 5606880,
+    "name": "ATROPHY - SUPPORTER PACK"
+  },
   "5863230": {
     "parent": 5420820,
     "name": "Manga Shop: Tidy Up! - Naughty Collection"
+  },
+  "5865380": {
+    "parent": 984680,
+    "name": "Interstellar Space: Genesis - Apocalypse"
   },
   "5866470": {
     "parent": 5629950,
@@ -351311,6 +351367,14 @@
     "parent": 3498670,
     "name": "Drink the Ocean - Supporter Pack"
   },
+  "5871150": {
+    "parent": 2241570,
+    "name": "Legend of Edda: Pegasus - Founder's Pack"
+  },
+  "5871160": {
+    "parent": 2241570,
+    "name": "Legend of Edda: Pegasus - Founder's Pack Deluxe"
+  },
   "5871500": {
     "parent": 4304620,
     "name": "OVR Overlay Translator - AI Companion"
@@ -351331,6 +351395,10 @@
     "parent": 5774740,
     "name": "DiceTop - Christmas Dice Set"
   },
+  "5872670": {
+    "parent": 5462430,
+    "name": "Barbarians: The Free Tribes - Conquest of Empires"
+  },
   "5873060": {
     "parent": 5136710,
     "name": "Goblin Smasher Supporter Pack"
@@ -351346,6 +351414,10 @@
   "5874790": {
     "parent": 2084450,
     "name": "Direct Contact: Chapter Two — Operation Dark Horse"
+  },
+  "5874800": {
+    "parent": 4004820,
+    "name": "FreeStyle Football 2 - Son Heung-min player"
   },
   "5875110": {
     "parent": 4595540,
@@ -351375,6 +351447,10 @@
     "parent": 5054210,
     "name": "The Adventurer's Guild Idler - Supporter Pack"
   },
+  "5879300": {
+    "parent": 5870560,
+    "name": "Keyboard Pet - Nameplate, Keyboard & Mouse Pack"
+  },
   "5880660": {
     "parent": 4771250,
     "name": "OverlayBoard - Daily Flow"
@@ -351387,6 +351463,10 @@
     "parent": 4281680,
     "name": "Cambell's Oddity Box - Prismfall"
   },
+  "5883280": {
+    "parent": 4234600,
+    "name": "Stick Season - Outlaws"
+  },
   "5883710": {
     "parent": 5836460,
     "name": "龙虎快打 - 狐妹"
@@ -351394,6 +351474,10 @@
   "5883720": {
     "parent": 5836460,
     "name": "龙虎快打 - 雷绫"
+  },
+  "5884250": {
+    "parent": 3794810,
+    "name": "Pieceful Gallery - John Singer Sargent"
   },
   "5884560": {
     "parent": 4781800,
@@ -351407,9 +351491,37 @@
     "parent": 4899690,
     "name": "Dead Acres - Beach Squad Skin Pack"
   },
+  "5885430": {
+    "parent": 3492120,
+    "name": "Legion Was Here - Underworld"
+  },
+  "5887190": {
+    "parent": 2761670,
+    "name": "不祥之夜：回魂 - 沈知微"
+  },
+  "5887490": {
+    "parent": 4600990,
+    "name": "Clash of Crests - Horns of the Steppe"
+  },
   "5887670": {
     "parent": 4968700,
     "name": "Hoop Dynasty: Rise of a Legend – Wallpaper Collection Vol. 1"
+  },
+  "5887820": {
+    "parent": 5866110,
+    "name": "Crown of Black Sails - Tortuga"
+  },
+  "5888800": {
+    "parent": 5521270,
+    "name": "LingoCrew - Maimai, Let’s Go Fishing!"
+  },
+  "5888830": {
+    "parent": 4663550,
+    "name": "Dungeon Within - Skin Collection"
+  },
+  "5890010": {
+    "parent": 3936270,
+    "name": "It's Fine - Supporter Pack"
   },
   "5892760": {
     "parent": 5781740,
@@ -351443,6 +351555,10 @@
     "parent": 5781740,
     "name": "Rangers and Renegades - Exotic Runes & Power Frames"
   },
+  "5892870": {
+    "parent": 5781740,
+    "name": "Rangers and Renegades - Roads of the Realm"
+  },
   "5892890": {
     "parent": 5781740,
     "name": "Rangers and Renegades - Age of Dragons"
@@ -351462,5 +351578,93 @@
   "5892930": {
     "parent": 5781740,
     "name": "Rangers and Renegades - Far Horizons & The Old World"
+  },
+  "5893430": {
+    "parent": 3005360,
+    "name": "GunBang: Siege Expansion"
+  },
+  "5893500": {
+    "parent": 5584830,
+    "name": "Case Unknown: The Complete Files - The True Crime Files, Vol. 2"
+  },
+  "5893570": {
+    "parent": 5404620,
+    "name": "The Fatal Card - Speech Translation"
+  },
+  "5895580": {
+    "parent": 3794810,
+    "name": "Pieceful Gallery - Alphonse Mucha II"
+  },
+  "5898230": {
+    "parent": 4151850,
+    "name": "GDD Creator Model Reduce Tool"
+  },
+  "5898870": {
+    "parent": 3249100,
+    "name": "Virtual Interactive Fireplace - Hedgehogs"
+  },
+  "5898880": {
+    "parent": 3249100,
+    "name": "Virtual Interactive Fireplace - Marmots"
+  },
+  "5898890": {
+    "parent": 3249100,
+    "name": "Virtual Interactive Fireplace - Rabbits"
+  },
+  "5898900": {
+    "parent": 3249100,
+    "name": "Virtual Interactive Fireplace - Turtles"
+  },
+  "5899660": {
+    "parent": 2619180,
+    "name": "小夜怪奇物语追加肉鸽模式：百夜异闻"
+  },
+  "5900320": {
+    "parent": 3064800,
+    "name": "Kizunare Fable - A World Beyond - DLC"
+  },
+  "5900730": {
+    "parent": 5676100,
+    "name": "Crownibble - Story Campaign"
+  },
+  "5900750": {
+    "parent": 5676100,
+    "name": "Crownibble - Supporter Pack"
+  },
+  "5900760": {
+    "parent": 5676100,
+    "name": "Crownibble - Moonstone Castle Skin"
+  },
+  "5900770": {
+    "parent": 5676100,
+    "name": "Crownibble - Crimson Castle Skin"
+  },
+  "5904160": {
+    "parent": 5781740,
+    "name": "Rangers and Renegades - Playable Human Woman"
+  },
+  "5905180": {
+    "parent": 4380730,
+    "name": "Red Passport: Deported – Novosibirsk by Scooter"
+  },
+  "5905190": {
+    "parent": 4380730,
+    "name": "Red Passport: Deported – The Cashier's List"
+  },
+  "5905210": {
+    "parent": 4380730,
+    "name": "Red Passport: Deported – A Parcel for Moscow"
+  },
+  "5905220": {
+    "parent": 4380730,
+    "name": "Red Passport: Deported – Boxcar Radio"
+  },
+  "5906190": {
+    "parent": 5015840,
+    "name": "Moto Courier Simulator - Supporter Pack"
+  },
+  "5907370": {
+    "parent": 5870560,
+    "name": "Keyboard Pet - Paw Stickers"
   }
 }
