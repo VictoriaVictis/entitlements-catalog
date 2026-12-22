@@ -349765,15 +349765,15 @@
   },
   "5769290": {
     "parent": 4321430,
-    "name": "GamingPulsePRO — Offline Translation Pack: Fast"
+    "name": "GamingPulsePRO — Local AI Translate: Fast"
   },
   "5769300": {
     "parent": 4321430,
-    "name": "GamingPulsePRO — Offline Translation Pack: Accurate"
+    "name": "GamingPulsePRO — Local AI Translate: Accurate"
   },
   "5769310": {
     "parent": 4321430,
-    "name": "GamingPulsePRO — Offline Translation Pack: Max"
+    "name": "GamingPulsePRO — Local AI Translate: Max"
   },
   "5770010": {
     "parent": 2439600,
@@ -349797,7 +349797,7 @@
   },
   "5771170": {
     "parent": 4321430,
-    "name": "GamingPulsePRO — Offline Translation Pack: Speech"
+    "name": "GamingPulsePRO — Local AI Translate: Speech"
   },
   "5771180": {
     "parent": 5452650,
@@ -349818,6 +349818,10 @@
   "5772710": {
     "parent": 5650360,
     "name": "101 Cats: Merry Christmas - EXTRA LEVEL"
+  },
+  "5773100": {
+    "parent": 5545000,
+    "name": "Lily: Containment Protocol - Classified Archives"
   },
   "5773600": {
     "parent": 4371210,
@@ -349877,7 +349881,7 @@
   },
   "5776300": {
     "parent": 4321430,
-    "name": "GamingPulsePRO — Offline Voice Pack"
+    "name": "GamingPulsePRO — Local AI Voice"
   },
   "5776740": {
     "parent": 4134440,
@@ -350278,6 +350282,18 @@
   "5796940": {
     "parent": 3768760,
     "name": "007 First Light - Crown of Aleph"
+  },
+  "5797200": {
+    "parent": 5555210,
+    "name": "I Am Cat: Vacation - Beach Pack"
+  },
+  "5797210": {
+    "parent": 5555210,
+    "name": "I Am Cat: Vacation - Santa Pack"
+  },
+  "5797220": {
+    "parent": 5555210,
+    "name": "I Am Cat: Vacation - Summer Pack"
   },
   "5797950": {
     "parent": 5352000,
@@ -350835,6 +350851,10 @@
     "parent": 3929970,
     "name": "Cave Crave VR: Deep Harvest"
   },
+  "5838740": {
+    "parent": 4992660,
+    "name": "Scawy Game - Kenguin’s Cwistmas"
+  },
   "5838850": {
     "parent": 1466060,
     "name": "Tainted Grail: The Fall of Avalon - Tuathan Bonus Content"
@@ -351339,6 +351359,14 @@
     "parent": 5016220,
     "name": "Pixel Airport Tycoon 3D - Aircraft Pack 3"
   },
+  "5876950": {
+    "parent": 5797060,
+    "name": "Fight Every Battle - Original Campaigns"
+  },
+  "5877850": {
+    "parent": 5623230,
+    "name": "Desktop Doodle - into 3D"
+  },
   "5878930": {
     "parent": 2801310,
     "name": "Eight Legs, Seven Nights - Soundtrack, Novella and Art"
@@ -351346,6 +351374,10 @@
   "5879260": {
     "parent": 5054210,
     "name": "The Adventurer's Guild Idler - Supporter Pack"
+  },
+  "5880660": {
+    "parent": 4771250,
+    "name": "OverlayBoard - Daily Flow"
   },
   "5881540": {
     "parent": 3399660,
@@ -351378,5 +351410,57 @@
   "5887670": {
     "parent": 4968700,
     "name": "Hoop Dynasty: Rise of a Legend – Wallpaper Collection Vol. 1"
+  },
+  "5892760": {
+    "parent": 5781740,
+    "name": "Rangers and Renegades - Multiplayer"
+  },
+  "5892780": {
+    "parent": 5781740,
+    "name": "Rangers and Renegades - Basic Runes"
+  },
+  "5892790": {
+    "parent": 5781740,
+    "name": "Rangers and Renegades - Playable Races"
+  },
+  "5892800": {
+    "parent": 5781740,
+    "name": "Rangers and Renegades - Armory & Legendary Weapons"
+  },
+  "5892820": {
+    "parent": 5781740,
+    "name": "Rangers and Renegades - Wardrobe: Knights & Rangers"
+  },
+  "5892830": {
+    "parent": 5781740,
+    "name": "Rangers and Renegades - Wardrobe: Renegades & Outlaws"
+  },
+  "5892840": {
+    "parent": 5781740,
+    "name": "Rangers and Renegades - Wardrobe: Arcana & Dark Arts"
+  },
+  "5892850": {
+    "parent": 5781740,
+    "name": "Rangers and Renegades - Exotic Runes & Power Frames"
+  },
+  "5892890": {
+    "parent": 5781740,
+    "name": "Rangers and Renegades - Age of Dragons"
+  },
+  "5892900": {
+    "parent": 5781740,
+    "name": "Rangers and Renegades - Crypts of the Undead"
+  },
+  "5892910": {
+    "parent": 5781740,
+    "name": "Rangers and Renegades - Wilds & Ancient Forests"
+  },
+  "5892920": {
+    "parent": 5781740,
+    "name": "Rangers and Renegades - Abyss & Crystal Depths"
+  },
+  "5892930": {
+    "parent": 5781740,
+    "name": "Rangers and Renegades - Far Horizons & The Old World"
   }
 }
