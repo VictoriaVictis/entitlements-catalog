@@ -350399,6 +350399,18 @@
     "parent": 223750,
     "name": "DCS: F-104 by Aerges"
   },
+  "5803860": {
+    "parent": 5797700,
+    "name": "Sigil Wright - Coffee (No Game Content)"
+  },
+  "5803870": {
+    "parent": 5797700,
+    "name": "Sigil Wright - Coffee Pot (No Game Content)"
+  },
+  "5803880": {
+    "parent": 5797700,
+    "name": "Sigil Wright - Coffee Patron (No Game Content)"
+  },
   "5804370": {
     "parent": 5352440,
     "name": "RETURN TO 1990 - Jaehyuk's Story 1: The Third Son"
@@ -351703,9 +351715,29 @@
     "parent": 3936270,
     "name": "It's Fine - Supporter Pack"
   },
+  "5890080": {
+    "parent": 4387530,
+    "name": "Typoet - Watercolor Theme Pack"
+  },
   "5890850": {
     "parent": 5640860,
     "name": "Epeiros: Rhineland Aether"
+  },
+  "5890990": {
+    "parent": 2440590,
+    "name": "AR3NA - Voxel Royale"
+  },
+  "5891000": {
+    "parent": 2440590,
+    "name": "AR3NA - Foosball Circuit"
+  },
+  "5891010": {
+    "parent": 2440590,
+    "name": "AR3NA - Circuit (Game Boy)"
+  },
+  "5891020": {
+    "parent": 2440590,
+    "name": "AR3NA - Circuit (NES)"
   },
   "5892320": {
     "parent": 2423300,
