@@ -350183,6 +350183,10 @@
     "parent": 3850550,
     "name": "Isekai: Waifu Overlord - New Year DLC"
   },
+  "5785830": {
+    "parent": 5187960,
+    "name": "Touchline Stadium Pack 1"
+  },
   "5786100": {
     "parent": 4321950,
     "name": "My Type of Goblin: A Climbing ASDFenture - Supporter Package"
@@ -351061,7 +351065,7 @@
   },
   "5845360": {
     "parent": 3889960,
-    "name": "Warface - Armed and dangereous"
+    "name": "Warface - Armed and dangerous"
   },
   "5845370": {
     "parent": 3889960,
@@ -351430,6 +351434,10 @@
   "5861360": {
     "parent": 5375340,
     "name": "YUU VS. ALL! - Artbook"
+  },
+  "5861460": {
+    "parent": 4965130,
+    "name": "Corridors - Multiplayer"
   },
   "5861470": {
     "parent": 5065720,
@@ -351954,6 +351962,10 @@
   "5908480": {
     "parent": 4068780,
     "name": "The Neeblarium - Streamer Garden"
+  },
+  "5909240": {
+    "parent": 5106770,
+    "name": "Lyrica Pro"
   },
   "5910320": {
     "parent": 3673500,
