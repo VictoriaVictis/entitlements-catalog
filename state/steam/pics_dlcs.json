@@ -349755,6 +349755,14 @@
     "parent": 5141170,
     "name": "Screen Nook Supporter Pack"
   },
+  "5768110": {
+    "parent": 282800,
+    "name": "100% Orange Juice - Audio Drama EP 1: Sora and the Sunflower"
+  },
+  "5768120": {
+    "parent": 282800,
+    "name": "100% Orange Juice - Audio Drama EP 2: Beach Party"
+  },
   "5768730": {
     "parent": 5766390,
     "name": "Cozy Cat Gomoku – Supporter Pack"
@@ -349922,6 +349930,10 @@
   "5777180": {
     "parent": 5777150,
     "name": "Pewpkins - Christmas Pack"
+  },
+  "5777260": {
+    "parent": 4550370,
+    "name": "Tower Realm : System Cultivating Chapter 2"
   },
   "5777330": {
     "parent": 669330,
@@ -351915,6 +351927,10 @@
     "parent": 4964120,
     "name": "Fantasy Idle RPG - Black Banner Mercenaries DLC"
   },
+  "5902940": {
+    "parent": 5587630,
+    "name": "Its Just Rocks - Supporter Pack"
+  },
   "5904160": {
     "parent": 5781740,
     "name": "Rangers and Renegades - Playable Human Woman"
@@ -351986,6 +352002,10 @@
   "5910390": {
     "parent": 1904160,
     "name": "Trainz Plus DLC - ZecRail K Class Type 2 - Canadian Red & 2026 Christmas Pack"
+  },
+  "5917480": {
+    "parent": 5465170,
+    "name": "BLOOD IRON - Supporter Pack"
   },
   "5930280": {
     "parent": 5912760,
