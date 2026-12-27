@@ -350055,6 +350055,26 @@
     "parent": 5267680,
     "name": "Creamy Ice Creams - Deluxe Skin Pack"
   },
+  "5781040": {
+    "parent": 5647400,
+    "name": "Glitch: Living Patch — Season 2: Sweet Glitch"
+  },
+  "5781050": {
+    "parent": 5647400,
+    "name": "Glitch: Living Patch — Season 3: Neon Track"
+  },
+  "5781110": {
+    "parent": 5647400,
+    "name": "Glitch: Living Patch — Hero Pack: Glitch"
+  },
+  "5781120": {
+    "parent": 5647400,
+    "name": "Glitch: Living Patch — Hero Pack: Kubo"
+  },
+  "5781130": {
+    "parent": 5647400,
+    "name": "Glitch: Living Patch — Hero Pack: Drift"
+  },
   "5781310": {
     "parent": 4404180,
     "name": "GOLF+ - Payne's Valley"
@@ -351639,6 +351659,14 @@
     "parent": 5574040,
     "name": "Gym Squad: Sun's Out, Guns Out"
   },
+  "5876660": {
+    "parent": 1101190,
+    "name": "Dungeon Defenders: Awakened - Act6"
+  },
+  "5876670": {
+    "parent": 1101190,
+    "name": "Dungeon Defenders: Awakened - Outcast Hero DLC"
+  },
   "5876690": {
     "parent": 5016220,
     "name": "Pixel Airport Tycoon 3D - Aircraft Pack 3"
@@ -352050,6 +352078,14 @@
   "5917480": {
     "parent": 5465170,
     "name": "BLOOD IRON - Supporter Pack"
+  },
+  "5926970": {
+    "parent": 1433190,
+    "name": "Welcome to Emba - Digital Artbook & Poster"
+  },
+  "5930150": {
+    "parent": 5070220,
+    "name": "Creator Shelter - DLC Science"
   },
   "5930280": {
     "parent": 5912760,
