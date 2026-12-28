@@ -349767,6 +349767,10 @@
     "parent": 5766390,
     "name": "Cozy Cat Gomoku – Supporter Pack"
   },
+  "5768800": {
+    "parent": 4797490,
+    "name": "CutBench: Caption Pack"
+  },
   "5768850": {
     "parent": 5044240,
     "name": "InkQuest – Exporter for Android™"
@@ -350975,6 +350979,10 @@
     "parent": 1333350,
     "name": "Angel Legion-DLC Sexy Beach C"
   },
+  "5835680": {
+    "parent": 1333350,
+    "name": "Angel Legion-DLC Sexy Beach D"
+  },
   "5836690": {
     "parent": 1425000,
     "name": "EndlessAlice: Koraku Casual"
@@ -351366,6 +351374,10 @@
   "5855400": {
     "parent": 3878820,
     "name": "Quizy Peasy – Christmas Quiz Pack"
+  },
+  "5855530": {
+    "parent": 3943450,
+    "name": "Island Keeper - Supporter Pack"
   },
   "5855610": {
     "parent": 4460370,
@@ -351767,6 +351779,10 @@
     "parent": 3218710,
     "name": "Everlusting Life - Mascot Erebria"
   },
+  "5886670": {
+    "parent": 4543760,
+    "name": "Who's My Manito? - Secret Plus"
+  },
   "5887190": {
     "parent": 2761670,
     "name": "不祥之夜：回魂 - 沈知微"
@@ -351943,6 +351959,10 @@
     "parent": 4151850,
     "name": "GDD Creator Model Reduce Tool"
   },
+  "5898400": {
+    "parent": 5705460,
+    "name": "Prepackaged Food Industry Artbook"
+  },
   "5898870": {
     "parent": 3249100,
     "name": "Virtual Interactive Fireplace - Hedgehogs"
@@ -352031,6 +352051,22 @@
     "parent": 5015840,
     "name": "Moto Courier Simulator - Supporter Pack"
   },
+  "5906560": {
+    "parent": 5902090,
+    "name": "Paper Duel - Animal Brigade"
+  },
+  "5906570": {
+    "parent": 5902090,
+    "name": "Paper Duel - Dino World"
+  },
+  "5906590": {
+    "parent": 5902090,
+    "name": "Paper Duel - Star Patrol"
+  },
+  "5906600": {
+    "parent": 5902090,
+    "name": "Paper Duel - Ocean Raiders"
+  },
   "5907370": {
     "parent": 5870560,
     "name": "Keyboard Pet - Paw Stickers"
@@ -352083,9 +352119,21 @@
     "parent": 5465170,
     "name": "BLOOD IRON - Supporter Pack"
   },
+  "5924310": {
+    "parent": 5771360,
+    "name": "Seam of the Abyss - Wings of the Eclipse"
+  },
   "5926970": {
     "parent": 1433190,
     "name": "Welcome to Emba - Digital Artbook & Poster"
+  },
+  "5927360": {
+    "parent": 5659500,
+    "name": "Cinder Vigil - Bat Pip"
+  },
+  "5927390": {
+    "parent": 5659500,
+    "name": "Cinder Vigil - Drake Boba"
   },
   "5930150": {
     "parent": 5070220,
@@ -352098,5 +352146,9 @@
   "5930290": {
     "parent": 5912760,
     "name": "Rizz or Miss Waifu Dating Wallpaper Pack"
+  },
+  "5931410": {
+    "parent": 5342180,
+    "name": "Shovel That Snow - Supporter Edition"
   }
 }
