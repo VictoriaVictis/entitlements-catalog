@@ -350407,6 +350407,10 @@
     "parent": 5774740,
     "name": "DiceTop - Crimson Court Dice Set"
   },
+  "5800080": {
+    "parent": 5684440,
+    "name": "Hearthrealm Idle - Full Game"
+  },
   "5801970": {
     "parent": 5045040,
     "name": "Traymon World - Convenience Pack II"
@@ -350530,6 +350534,10 @@
   "5808040": {
     "parent": 5044390,
     "name": "BLOODMONEY: Requiem - Digital Artbook"
+  },
+  "5808370": {
+    "parent": 1471180,
+    "name": "梦江湖 高清资源包"
   },
   "5808620": {
     "parent": 4885100,
@@ -350759,6 +350767,10 @@
     "parent": 3095960,
     "name": "周易六爻占卜游戏-事业求财"
   },
+  "5824770": {
+    "parent": 4876620,
+    "name": "Three Kingdoms: March - Sengoku Japan"
+  },
   "5824810": {
     "parent": 5208510,
     "name": "Embersong: History Is Yours - Young Nations, Fallen Realms"
@@ -350778,6 +350790,10 @@
   "5825370": {
     "parent": 5554880,
     "name": "Hinata - Supporter Pack"
+  },
+  "5826010": {
+    "parent": 5821650,
+    "name": "Voxlore GM"
   },
   "5826130": {
     "parent": 5018740,
@@ -352151,17 +352167,97 @@
     "parent": 1904160,
     "name": "Trainz Plus DLC - ZecRail K Class Type 2 - Canadian Red & 2026 Christmas Pack"
   },
+  "5912970": {
+    "parent": 5715850,
+    "name": "Bannervale - The Amber Orchards"
+  },
+  "5912980": {
+    "parent": 5715850,
+    "name": "Bannervale - Harvest Finery"
+  },
+  "5913150": {
+    "parent": 3405460,
+    "name": "Melon Clicker - The Sand Sea"
+  },
   "5913940": {
     "parent": 5841980,
     "name": "Command Sector: Ukraine"
+  },
+  "5913950": {
+    "parent": 5841980,
+    "name": "Command Sector: Syria"
+  },
+  "5913960": {
+    "parent": 5841980,
+    "name": "Command Sector: India vs Pakistan"
+  },
+  "5914640": {
+    "parent": 1667100,
+    "name": "HardPunch: Fuck 4Joy Again"
+  },
+  "5915940": {
+    "parent": 4611230,
+    "name": "Secrets Within Us Bonus Pack"
   },
   "5917480": {
     "parent": 5465170,
     "name": "BLOOD IRON - Supporter Pack"
   },
+  "5918150": {
+    "parent": 5161380,
+    "name": "Draw My Home: Critter Cottages"
+  },
+  "5918160": {
+    "parent": 5161380,
+    "name": "Draw My Home: Nature Nooks"
+  },
+  "5918930": {
+    "parent": 5065720,
+    "name": "Server-Admin Simulator - Quantum Lab"
+  },
+  "5919180": {
+    "parent": 5065720,
+    "name": "Server-Admin Simulator - Blue Team"
+  },
+  "5919200": {
+    "parent": 5065720,
+    "name": "Server-Admin Simulator - Mainframe 1975"
+  },
+  "5919210": {
+    "parent": 5065720,
+    "name": "Server-Admin Simulator - Edge & 5G"
+  },
+  "5919220": {
+    "parent": 5065720,
+    "name": "Server-Admin Simulator - Orbit"
+  },
+  "5919230": {
+    "parent": 5065720,
+    "name": "Server-Admin Simulator - Heat Recovery"
+  },
+  "5919240": {
+    "parent": 5065720,
+    "name": "Server-Admin Simulator - Hostile Takeover"
+  },
+  "5923310": {
+    "parent": 5836460,
+    "name": "龙虎快打-雪鸢"
+  },
+  "5923370": {
+    "parent": 5830010,
+    "name": "Particle Pet - Expansion Pack"
+  },
   "5924310": {
     "parent": 5771360,
     "name": "Seam of the Abyss - Wings of the Eclipse"
+  },
+  "5924960": {
+    "parent": 5021190,
+    "name": "MeMe Fight - Extra Large"
+  },
+  "5926840": {
+    "parent": 5766570,
+    "name": "Founder's Pack"
   },
   "5926970": {
     "parent": 1433190,
@@ -352207,6 +352303,14 @@
     "parent": 5012600,
     "name": "Ticker & Trade - Free Starter Pack"
   },
+  "5937060": {
+    "parent": 3054950,
+    "name": "Frost Survival VR - Royal Court Pack"
+  },
+  "5938300": {
+    "parent": 5343400,
+    "name": "Car Flipper - Body Kit Pack"
+  },
   "5938860": {
     "parent": 3874510,
     "name": "Nightmare Mines - Infernal Ruby Board"
@@ -352230,5 +352334,17 @@
   "5946350": {
     "parent": 4641100,
     "name": "Final Shelter - Supporter Pack"
+  },
+  "5949800": {
+    "parent": 236390,
+    "name": "War Thunder - J-15 Pack"
+  },
+  "5949820": {
+    "parent": 2660890,
+    "name": "Hero Autobattler - Starter Pack"
+  },
+  "5954250": {
+    "parent": 2660890,
+    "name": "Hero Autobattler - Supporter Pack"
   }
 }
