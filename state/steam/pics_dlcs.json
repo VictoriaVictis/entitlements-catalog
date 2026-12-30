@@ -351307,6 +351307,14 @@
     "parent": 5263070,
     "name": "Dice & Battle - Night Watch Expansion"
   },
+  "5852320": {
+    "parent": 5569950,
+    "name": "Mine Ore Else - Multiplayer"
+  },
+  "5852380": {
+    "parent": 5531640,
+    "name": "Push Their Buttons - Multiplayer"
+  },
   "5853350": {
     "parent": 4321430,
     "name": "GamingPulsePRO — Local AI: Lite"
@@ -351843,9 +351851,17 @@
     "parent": 5454740,
     "name": "Ops It Was Me"
   },
+  "5882360": {
+    "parent": 5454740,
+    "name": "Cluedo Exprés: La pista del cero"
+  },
   "5882900": {
     "parent": 4281680,
     "name": "Cambell's Oddity Box - Prismfall"
+  },
+  "5882920": {
+    "parent": 5874020,
+    "name": "Bayan Ko - Official Art Book & Path Guide"
   },
   "5883280": {
     "parent": 4234600,
@@ -352471,6 +352487,14 @@
     "parent": 5516220,
     "name": "R Engine™ Temple Pack"
   },
+  "5936560": {
+    "parent": 1066890,
+    "name": "Automobilista 2 - Circuit du Mans 1971"
+  },
+  "5936580": {
+    "parent": 1066890,
+    "name": "Automobilista 2 - Historical Endurance Pack Pt3"
+  },
   "5937060": {
     "parent": 3054950,
     "name": "Frost Survival VR - Royal Court Pack"
@@ -352534,6 +352558,18 @@
   "5962200": {
     "parent": 5521270,
     "name": "LingoCrew - AMD ROCm Acceleration Pack"
+  },
+  "5965630": {
+    "parent": 5343400,
+    "name": "Car Flipper - Rims Pack"
+  },
+  "5966100": {
+    "parent": 5171200,
+    "name": "Glintwave - Supporter Pack"
+  },
+  "5968730": {
+    "parent": 5194380,
+    "name": "FLATBED - OFFLINE"
   },
   "5969620": {
     "parent": 3468530,
