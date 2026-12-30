@@ -350871,6 +350871,10 @@
     "parent": 4801600,
     "name": "Yuanrong - Art & Wallpaper Pack"
   },
+  "5829130": {
+    "parent": 1097580,
+    "name": "CUSTOM ORDER MAID 3D2 It's a Night Magic Naughty Christmas Workout ALL in ONE Pack"
+  },
   "5829320": {
     "parent": 4211860,
     "name": "Mushroom Nook - Supporter Pack [More Chest Styles]"
@@ -351210,6 +351214,18 @@
   "5851510": {
     "parent": 5842020,
     "name": "Dungeon Maker - Little Hero & Corrupted Hero Skin Bundle"
+  },
+  "5851560": {
+    "parent": 4434550,
+    "name": "Game Chat Translator - Advanced Translation (12 GB VRAM)"
+  },
+  "5851570": {
+    "parent": 4434550,
+    "name": "Game Chat Translator - Pro Translation (24 GB VRAM)"
+  },
+  "5851590": {
+    "parent": 4434550,
+    "name": "Game Chat Translator - Ultra Translation (32 GB VRAM)"
   },
   "5851860": {
     "parent": 5851480,
@@ -351679,6 +351695,10 @@
     "parent": 5136710,
     "name": "Goblin Smasher Supporter Pack"
   },
+  "5873800": {
+    "parent": 3582690,
+    "name": "Night Crew - Supporters Pack"
+  },
   "5873990": {
     "parent": 2084450,
     "name": "Direct Contact: Chapter One — Cold Breach"
@@ -351698,6 +351718,46 @@
   "5875110": {
     "parent": 4595540,
     "name": "Touhou Erosion - Marisa's Story"
+  },
+  "5875410": {
+    "parent": 5835230,
+    "name": "Boop Squad - Buddy"
+  },
+  "5875420": {
+    "parent": 5835230,
+    "name": "Boop Squad - Labrador Pack"
+  },
+  "5875430": {
+    "parent": 5835230,
+    "name": "Boop Squad - German Shepherd Pack"
+  },
+  "5875440": {
+    "parent": 5835230,
+    "name": "Boop Squad - Pit Bull Pack"
+  },
+  "5875450": {
+    "parent": 5835230,
+    "name": "Boop Squad - Play Pack"
+  },
+  "5875460": {
+    "parent": 5835230,
+    "name": "Boop Squad - Party Pack"
+  },
+  "5875480": {
+    "parent": 5835230,
+    "name": "Boop Squad - Sock Pack"
+  },
+  "5875490": {
+    "parent": 5835230,
+    "name": "Boop Squad - Toe Bean Pack"
+  },
+  "5875500": {
+    "parent": 5835230,
+    "name": "Boop Squad - Treat Pack"
+  },
+  "5875510": {
+    "parent": 5835230,
+    "name": "Boop Squad - Dog Bed Pack"
   },
   "5875630": {
     "parent": 5029630,
@@ -351983,6 +352043,22 @@
     "parent": 5888080,
     "name": "Dungeon Squad - Complete Skin Pack"
   },
+  "5895130": {
+    "parent": 5527700,
+    "name": "DFC : Desktop Football Club - Storage Expansion"
+  },
+  "5895140": {
+    "parent": 5527700,
+    "name": "DFC : Desktop Football Club - Manager Package"
+  },
+  "5895150": {
+    "parent": 5527700,
+    "name": "DFC : Desktop Football Club - Stadium Pack"
+  },
+  "5895160": {
+    "parent": 5527700,
+    "name": "DFC : Desktop Football Club - Uniform Pack"
+  },
   "5895400": {
     "parent": 5895230,
     "name": "The Long Drive GrassLand Axe"
@@ -352095,6 +352171,14 @@
     "parent": 5781740,
     "name": "Rangers and Renegades - Playable Human Woman"
   },
+  "5904720": {
+    "parent": 4388140,
+    "name": "直播搭子 - 字幕条"
+  },
+  "5904730": {
+    "parent": 4388140,
+    "name": "直播搭子 - 声控皮套"
+  },
   "5905180": {
     "parent": 4380730,
     "name": "Red Passport: Deported – Novosibirsk by Scooter"
@@ -352166,6 +352250,18 @@
   "5909240": {
     "parent": 5106770,
     "name": "Lyrica Pro"
+  },
+  "5909870": {
+    "parent": 5178530,
+    "name": "ZOMBIEEARTH - Construction Pack"
+  },
+  "5909930": {
+    "parent": 5835230,
+    "name": "Boop Squad - Fleecies"
+  },
+  "5909940": {
+    "parent": 5835230,
+    "name": "Boop Squad - Jammy Jams"
   },
   "5910320": {
     "parent": 3673500,
@@ -352266,6 +352362,30 @@
   "5919240": {
     "parent": 5065720,
     "name": "Server-Admin Simulator - Hostile Takeover"
+  },
+  "5919550": {
+    "parent": 5396410,
+    "name": "Hellbinder: Legions of Seduction - Wallpaper Pack"
+  },
+  "5921520": {
+    "parent": 1515220,
+    "name": "Virtual Driving School - Blue Light Ambulance Pack"
+  },
+  "5921530": {
+    "parent": 1515220,
+    "name": "Virtual Driving School - Blue Light Police Pack"
+  },
+  "5921540": {
+    "parent": 1515220,
+    "name": "Virtual Driving School - Weekend Escape Pack"
+  },
+  "5921550": {
+    "parent": 1515220,
+    "name": "Virtual Driving School - Working Fleet Pack"
+  },
+  "5922280": {
+    "parent": 5622300,
+    "name": "Smash the Walls - Vibe Pack"
   },
   "5923310": {
     "parent": 5836460,
@@ -352399,6 +352519,10 @@
     "parent": 2660890,
     "name": "Hero Autobattler - Starter Pack"
   },
+  "5952450": {
+    "parent": 5824390,
+    "name": "Before Tuonela - Founder’s Pack"
+  },
   "5954250": {
     "parent": 2660890,
     "name": "Hero Autobattler - Supporter Pack"
@@ -352406,5 +352530,33 @@
   "5956020": {
     "parent": 4486690,
     "name": "Breadcrumbs: Christmas Special"
+  },
+  "5962200": {
+    "parent": 5521270,
+    "name": "LingoCrew - AMD ROCm Acceleration Pack"
+  },
+  "5969620": {
+    "parent": 3468530,
+    "name": "B.E.S.T 2 4K renders"
+  },
+  "5979970": {
+    "parent": 4484780,
+    "name": "Hentai Blush — Snowbound Manor"
+  },
+  "5979980": {
+    "parent": 4275750,
+    "name": "Hentai Slut — Opening Night Encore"
+  },
+  "5979990": {
+    "parent": 4979790,
+    "name": "Lilith Waifu — Velvet Inferno"
+  },
+  "5980010": {
+    "parent": 4940290,
+    "name": "Desert Waifu — Starlit Caravan"
+  },
+  "5990250": {
+    "parent": 5133100,
+    "name": "Nympho Wonderland: Darkness Rises - Lia 3D Character Model"
   }
 }
