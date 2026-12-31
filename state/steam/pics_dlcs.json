@@ -352547,6 +352547,10 @@
     "parent": 5516220,
     "name": "R Engine™ MusicPack Vol.1"
   },
+  "5935220": {
+    "parent": 5516220,
+    "name": "R Engine™ Menu SFX"
+  },
   "5935230": {
     "parent": 5516220,
     "name": "R Engine™ StarfallVale"
@@ -352554,6 +352558,10 @@
   "5935240": {
     "parent": 5516220,
     "name": "R Engine™ MusicPack Vol.2"
+  },
+  "5935250": {
+    "parent": 5516220,
+    "name": "R Engine™ Combat SFX"
   },
   "5935260": {
     "parent": 5516220,
@@ -352635,6 +352643,10 @@
     "parent": 4486690,
     "name": "Breadcrumbs: Christmas Special"
   },
+  "5956470": {
+    "parent": 5936530,
+    "name": "INCORP: GIANT + GNOME DLC"
+  },
   "5962200": {
     "parent": 5521270,
     "name": "LingoCrew - AMD ROCm Acceleration Pack"
@@ -352658,6 +352670,14 @@
   "5969620": {
     "parent": 3468530,
     "name": "B.E.S.T 2 4K renders"
+  },
+  "5973120": {
+    "parent": 5365360,
+    "name": "ColdBurn: Ghosts Of Dead Stars"
+  },
+  "5976720": {
+    "parent": 5680000,
+    "name": "Milky On Air - New Year Special"
   },
   "5979970": {
     "parent": 4484780,
