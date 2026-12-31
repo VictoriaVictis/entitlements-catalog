@@ -350859,6 +350859,18 @@
     "parent": 4531670,
     "name": "Cromania – Gathering & Baking Auto-Clicker"
   },
+  "5828250": {
+    "parent": 3297310,
+    "name": "The Cursed Hour – Kegare"
+  },
+  "5828260": {
+    "parent": 3297310,
+    "name": "The Cursed Hour – The Plague Pilgrim"
+  },
+  "5828270": {
+    "parent": 3297310,
+    "name": "The Cursed Hour – The Corrupted"
+  },
   "5828530": {
     "parent": 5825270,
     "name": "Vacuum a Million Cubes - Full Universe"
@@ -351007,6 +351019,10 @@
     "parent": 1333350,
     "name": "Angel Legion-DLC Sexy Beach D"
   },
+  "5835690": {
+    "parent": 1333350,
+    "name": "Angel Legion-DLC Sexy Beach E"
+  },
   "5836690": {
     "parent": 1425000,
     "name": "EndlessAlice: Koraku Casual"
@@ -351150,6 +351166,10 @@
   "5845840": {
     "parent": 4349320,
     "name": "Pre-Warp Age - Multiple Stars"
+  },
+  "5846010": {
+    "parent": 4196280,
+    "name": "Tamerlane Chess – 3D Printable Pieces"
   },
   "5846500": {
     "parent": 5578650,
@@ -351807,6 +351827,10 @@
     "parent": 2801310,
     "name": "Eight Legs, Seven Nights - Soundtrack, Novella and Art"
   },
+  "5879130": {
+    "parent": 4607280,
+    "name": "MacroMesh-Mini Games"
+  },
   "5879260": {
     "parent": 5054210,
     "name": "The Adventurer's Guild Idler - Supporter Pack"
@@ -352299,6 +352323,54 @@
     "parent": 1904160,
     "name": "Trainz Plus DLC - ZecRail K Class Type 2 - Canadian Red & 2026 Christmas Pack"
   },
+  "5912090": {
+    "parent": 5912030,
+    "name": "SMYRNA - Frost Dragon Longship"
+  },
+  "5912100": {
+    "parent": 5912030,
+    "name": "SMYRNA - The Phantom Tide"
+  },
+  "5912110": {
+    "parent": 5912030,
+    "name": "SMYRNA - Steam Dreadnought"
+  },
+  "5912120": {
+    "parent": 5912030,
+    "name": "SMYRNA - Living Leviathan"
+  },
+  "5912130": {
+    "parent": 5912030,
+    "name": "SMYRNA - Lantern Junk"
+  },
+  "5912140": {
+    "parent": 5912030,
+    "name": "SMYRNA - Solar Barge"
+  },
+  "5912150": {
+    "parent": 5912030,
+    "name": "SMYRNA - Frost Citadel"
+  },
+  "5912160": {
+    "parent": 5912030,
+    "name": "SMYRNA - Clockwork Carrack"
+  },
+  "5912170": {
+    "parent": 5912030,
+    "name": "SMYRNA - Sky Zeppelin"
+  },
+  "5912180": {
+    "parent": 5912030,
+    "name": "SMYRNA - Island Turtle"
+  },
+  "5912190": {
+    "parent": 5912030,
+    "name": "SMYRNA - Obsidian Forge"
+  },
+  "5912200": {
+    "parent": 5912030,
+    "name": "SMYRNA - Star Galleon"
+  },
   "5912970": {
     "parent": 5715850,
     "name": "Bannervale - The Amber Orchards"
@@ -352326,6 +352398,10 @@
   "5914640": {
     "parent": 1667100,
     "name": "HardPunch: Fuck 4Joy Again"
+  },
+  "5914860": {
+    "parent": 4281680,
+    "name": "Cambell's Oddity Box - Brinewraith's Big Splash"
   },
   "5915940": {
     "parent": 4611230,
@@ -352402,6 +352478,10 @@
   "5922280": {
     "parent": 5622300,
     "name": "Smash the Walls - Vibe Pack"
+  },
+  "5922760": {
+    "parent": 5822700,
+    "name": "Cheap MIDI Player - Original MIDI file"
   },
   "5923310": {
     "parent": 5836460,
@@ -352562,6 +352642,10 @@
   "5965630": {
     "parent": 5343400,
     "name": "Car Flipper - Rims Pack"
+  },
+  "5965830": {
+    "parent": 4598620,
+    "name": "History Founder - Character Editor"
   },
   "5966100": {
     "parent": 5171200,
