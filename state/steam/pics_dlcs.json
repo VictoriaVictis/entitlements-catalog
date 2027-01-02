@@ -352319,6 +352319,10 @@
     "parent": 4380730,
     "name": "Red Passport: Deported – Boxcar Radio"
   },
+  "5905230": {
+    "parent": 4380730,
+    "name": "Red Passport: Deported – Fishing in Sirenevka"
+  },
   "5905560": {
     "parent": 5527800,
     "name": "No Asteroids - Supporter Pack"
@@ -352759,6 +352763,18 @@
     "parent": 5936530,
     "name": "INCORP: GIANT + GNOME DLC"
   },
+  "5957550": {
+    "parent": 5619600,
+    "name": "Die Neue Krone – Aufstieg zum Kaiser: Hof und Schicksal"
+  },
+  "5960490": {
+    "parent": 5632470,
+    "name": "Cartridge Garden - SNOWBORED"
+  },
+  "5960610": {
+    "parent": 5632470,
+    "name": "Cartridge Garden - CHAPITOY 3D"
+  },
   "5962200": {
     "parent": 5521270,
     "name": "LingoCrew - AMD ROCm Acceleration Pack"
@@ -352787,6 +352803,18 @@
     "parent": 5936530,
     "name": "INCORP: 4  NEW RACES"
   },
+  "5972260": {
+    "parent": 3833200,
+    "name": "Chest & Blade - Ice Path"
+  },
+  "5972270": {
+    "parent": 3833200,
+    "name": "Chest & Blade - Costume Pack"
+  },
+  "5972280": {
+    "parent": 3833200,
+    "name": "Chest & Blade - Dungeon Pack"
+  },
   "5973120": {
     "parent": 5365360,
     "name": "ColdBurn: Ghosts Of Dead Stars"
@@ -352811,12 +352839,32 @@
     "parent": 4940290,
     "name": "Desert Waifu — Starlit Caravan"
   },
+  "5982560": {
+    "parent": 4661960,
+    "name": "Escape to Ariah - Nightbloom Pack"
+  },
+  "5983310": {
+    "parent": 4661960,
+    "name": "Escape to Ariah - Emberwyrm Pack"
+  },
+  "5983320": {
+    "parent": 4661960,
+    "name": "Escape to Ariah - Gravelight Pack"
+  },
   "5984760": {
     "parent": 4603410,
     "name": "NeuralBeat Studio: Production Suite"
   },
+  "5989200": {
+    "parent": 1932960,
+    "name": "Doors and Doors - Mr. Frog: Chapter 2"
+  },
   "5990250": {
     "parent": 5133100,
     "name": "Nympho Wonderland: Darkness Rises - Lia 3D Character Model"
+  },
+  "5990540": {
+    "parent": 5355660,
+    "name": "Song Bao's Adventure: Song Bao 1727"
   }
 }
